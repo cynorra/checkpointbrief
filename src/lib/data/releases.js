@@ -4,7 +4,7 @@
 // entries here; past dates drop off the calendar automatically.
 // Auto-maintained by scripts/update-releases.mjs via Twitch IGDB API.
 
-export const CHECKED = "2026-11-27";
+export const CHECKED = "2026-11-28";
 
 const P = { PC: "PC", PS5: "PS5", XS: "Xbox Series X|S", NS: "Switch", NS2: "Switch 2" };
 
@@ -53,30 +53,6 @@ export const RELEASES = [
     "platforms": ["PS5", "Xbox Series X|S" ],
     "big": true,
     "href": "/gta-6/"
-  },
-  {
-    "date": "2026-11-28",
-    "title": "Love is Undead",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-11-28",
-    "title": "Love, in Debt!?",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-11-28",
-    "title": "Neko-nin ExHeart Spin! 2",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-11-28",
-    "title": "Second Saga",
-    "platforms": ["PC" ],
-    "big": false
   },
   {
     "date": "2026-11-29",
@@ -499,6 +475,12 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-01",
+    "title": "Hela: Of Mice & Magic",
+    "platforms": ["PC", "PS5", "Xbox Series X|S" ],
+    "big": true
+  },
+  {
+    "date": "2026-12-01",
     "title": "Kaperfahrt",
     "platforms": ["PC" ],
     "big": false
@@ -536,6 +518,12 @@ export const RELEASES = [
   {
     "date": "2026-12-01",
     "title": "Neverending Check-in: The Hotel Stories",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-01",
+    "title": "One More Tower",
     "platforms": ["PC" ],
     "big": false
   },
