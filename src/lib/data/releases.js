@@ -4,7 +4,7 @@
 // entries here; past dates drop off the calendar automatically.
 // Auto-maintained by scripts/update-releases.mjs via Twitch IGDB API.
 
-export const CHECKED = "2026-11-28";
+export const CHECKED = "2026-11-29";
 
 const P = { PC: "PC", PS5: "PS5", XS: "Xbox Series X|S", NS: "Switch", NS2: "Switch 2" };
 
@@ -53,30 +53,6 @@ export const RELEASES = [
     "platforms": ["PS5", "Xbox Series X|S" ],
     "big": true,
     "href": "/gta-6/"
-  },
-  {
-    "date": "2026-11-29",
-    "title": "Orion Blue",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-11-29",
-    "title": "Sakura Arms: Radiant Duels",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-11-29",
-    "title": "Shinovi Nexus: Senran Kagura",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-11-29",
-    "title": "The Wolf Among Us Remastered",
-    "platforms": ["Switch" ],
-    "big": true
   },
   {
     "date": "2026-11-30",
@@ -428,6 +404,12 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-01",
+    "title": "Bold: Networked Newt Action",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-01",
     "title": "Chronal Chain",
     "platforms": ["PC" ],
     "big": false
@@ -511,6 +493,12 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-01",
+    "title": "Meltdown Crew",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-01",
     "title": "Moto Trial Turbo",
     "platforms": ["PC" ],
     "big": false
@@ -589,6 +577,12 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-01",
+    "title": "The Sky Project: Land of Noris",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-01",
     "title": "They Are Rising",
     "platforms": ["PC" ],
     "big": false
@@ -596,6 +590,12 @@ export const RELEASES = [
   {
     "date": "2026-12-01",
     "title": "Tinker's Nook",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Trenchblocks",
     "platforms": ["PC" ],
     "big": false
   },
