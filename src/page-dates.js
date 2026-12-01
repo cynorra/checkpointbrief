@@ -15,7 +15,7 @@ export const PAGE_DATES = {
   "/contact/": { published: "2026-10-18" },
   "/how-we-verify/": { published: "2026-10-18" },
   "/editorial-policy/": { published: "2026-10-18" },
-  "/privacy/": { published: "2026-10-18" },
+  "/privacy/": { published: "2026-10-18", updated: "2026-12-01" },
   "/terms/": { published: "2026-10-18" },
   "/disclaimer/": { published: "2026-10-18" },
 };
