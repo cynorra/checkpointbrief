@@ -4,7 +4,7 @@
 // entries here; past dates drop off the calendar automatically.
 // Auto-maintained by scripts/update-releases.mjs via Twitch IGDB API.
 
-export const CHECKED = "2026-11-29";
+export const CHECKED = "2026-12-01";
 
 const P = { PC: "PC", PS5: "PS5", XS: "Xbox Series X|S", NS: "Switch", NS2: "Switch 2" };
 
@@ -55,559 +55,133 @@ export const RELEASES = [
     "href": "/gta-6/"
   },
   {
-    "date": "2026-11-30",
-    "title": "All Those Dungeons in Alva's Head",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-11-30",
-    "title": "Altitude Zero",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-11-30",
-    "title": "Ashen Swarm",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-11-30",
-    "title": "Ayakashi Profile",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-11-30",
-    "title": "Backflip Madness",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-11-30",
-    "title": "Barn Rush",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-11-30",
-    "title": "Best American Point-and-Click Adventury",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-11-30",
-    "title": "Bibliopyre",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-11-30",
-    "title": "Collapsle",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-11-30",
-    "title": "Defender of Darkness",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-11-30",
-    "title": "Desert Echo",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-11-30",
-    "title": "Dude, Trust Me",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-11-30",
-    "title": "Everlasting Curse",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-11-30",
-    "title": "Fearwoods",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-11-30",
-    "title": "Fishing Tales: Neko's Journey",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-11-30",
-    "title": "Flesh Grinding",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-11-30",
-    "title": "GrimKeep",
-    "platforms": ["PS5", "PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-11-30",
-    "title": "Hakoniwa Electric",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-11-30",
-    "title": "Haunted House Hellshift",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-11-30",
-    "title": "Hell Worlds Reinvigorated",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-11-30",
-    "title": "HypnoFish Inc.",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-11-30",
-    "title": "Idle Raiders: Second Run",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-11-30",
-    "title": "Impersonal",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-11-30",
-    "title": "In Time",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-11-30",
-    "title": "Insanitation",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-11-30",
-    "title": "Iris's Idle Log",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-11-30",
-    "title": "Kitchen of Gods",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-11-30",
-    "title": "Labyrinth",
-    "platforms": ["Xbox Series X|S" ],
-    "big": false
-  },
-  {
-    "date": "2026-11-30",
-    "title": "Magic Kingdom",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-11-30",
-    "title": "Null Vector",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-11-30",
-    "title": "Oloid",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-11-30",
-    "title": "Paint Gang",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-11-30",
-    "title": "Paradise Beyond the Nightmare",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-11-30",
-    "title": "Pastry Pile Up",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-11-30",
-    "title": "Perfectly Folded",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-11-30",
-    "title": "PhotoLoop",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-11-30",
-    "title": "PixelHeroScramble Plus",
-    "platforms": ["Switch", "PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-11-30",
-    "title": "Punch Through",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-11-30",
-    "title": "Raisin Universe",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-11-30",
-    "title": "RoadHouse Manager",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-11-30",
-    "title": "Shelves and Sorcery: Too Many Weapons!",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-11-30",
-    "title": "Shmandala",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-11-30",
-    "title": "Sort of Paradise",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-11-30",
-    "title": "Sort Till You Sleep",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-11-30",
-    "title": "Soul of Slime",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-11-30",
-    "title": "State Z",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-11-30",
-    "title": "Terrahold",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-11-30",
-    "title": "The Brave Few",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-11-30",
-    "title": "The Previous Owner",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-11-30",
-    "title": "Too. Many. Socks.",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-11-30",
-    "title": "Warhammer 40,000: Dawn of War IV",
-    "platforms": ["PC" ],
-    "big": true
-  },
-  {
-    "date": "2026-11-30",
-    "title": "What Was Lost",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-11-30",
-    "title": "Whitopia",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-11-30",
-    "title": "Winx Club: Moonlight Quest",
-    "platforms": ["Xbox Series X|S", "PS5", "Switch", "PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-11-30",
-    "title": "Worm Capitalist",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-11-30",
-    "title": "Xenotech Arena",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-01",
-    "title": "Anhedonia: Sanctuary of Ash",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-01",
-    "title": "Atlanta TD",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-01",
-    "title": "Bold: Networked Newt Action",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-01",
-    "title": "Chronal Chain",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-01",
-    "title": "DNA Nemesis",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-01",
-    "title": "Fishing Fever",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-01",
-    "title": "Former Dawn",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-01",
-    "title": "Graven",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-01",
-    "title": "Hacking Into Erebus",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-01",
-    "title": "Hag's Hand",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
     "date": "2026-12-01",
     "title": "Hela",
     "platforms": ["PC", "PS5", "Xbox Series X|S", "Switch 2" ]
   },
   {
-    "date": "2026-12-01",
-    "title": "Hela: Of Mice & Magic",
-    "platforms": ["PC", "PS5", "Xbox Series X|S" ],
-    "big": true
-  },
-  {
-    "date": "2026-12-01",
-    "title": "Kaperfahrt",
+    "date": "2026-12-02",
+    "title": "Airskipper",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-01",
-    "title": "Knights Province",
+    "date": "2026-12-02",
+    "title": "Buy the Dip, Milady",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-01",
-    "title": "Legal Beagll: Justice is Argued",
+    "date": "2026-12-02",
+    "title": "Cannon Keep",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-01",
-    "title": "Liminal Cage: Gin no Youkakutei",
+    "date": "2026-12-02",
+    "title": "Cecilia",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-01",
-    "title": "Lunadun: Lunatic Dungeon",
+    "date": "2026-12-02",
+    "title": "Cielle Is Not Happy",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-01",
-    "title": "Meltdown Crew",
+    "date": "2026-12-02",
+    "title": "Eight Legs, Seven Nights",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-01",
-    "title": "Moto Trial Turbo",
+    "date": "2026-12-02",
+    "title": "Emery Hearts",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-01",
-    "title": "Neverending Check-in: The Hotel Stories",
+    "date": "2026-12-02",
+    "title": "Fieldmade",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-01",
-    "title": "One More Tower",
+    "date": "2026-12-02",
+    "title": "Luma Island",
+    "platforms": ["PS5", "Xbox Series X|S" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Manifesto",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-01",
-    "title": "Oogies Chicken Quest",
+    "date": "2026-12-02",
+    "title": "Mombo Combo Legacy",
+    "platforms": ["PC", "Xbox Series X|S", "PS5" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Night Machine",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-01",
-    "title": "Patricide",
+    "date": "2026-12-02",
+    "title": "Outlier",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-01",
-    "title": "Pistol Cat",
+    "date": "2026-12-02",
+    "title": "Pistara",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-01",
-    "title": "Rise of Fati",
+    "date": "2026-12-02",
+    "title": "Quiet Bloom",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-01",
-    "title": "Salmon",
+    "date": "2026-12-02",
+    "title": "Sam, We Talked About This",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-01",
-    "title": "Shadow Mate",
+    "date": "2026-12-02",
+    "title": "Sheeple",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-01",
-    "title": "Silicone Heart",
+    "date": "2026-12-02",
+    "title": "Ski Lines: Trail Map",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-01",
-    "title": "Skate Mates",
+    "date": "2026-12-02",
+    "title": "Slickwave",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-01",
-    "title": "Skye",
+    "date": "2026-12-02",
+    "title": "Soulcery: Deck of Shadows",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-01",
-    "title": "SweetCanvas",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-01",
-    "title": "The Sky Project: Land of Noris",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-01",
-    "title": "They Are Rising",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-01",
-    "title": "Tinker's Nook",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-01",
-    "title": "Trenchblocks",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-01",
-    "title": "Wizalign",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-01",
-    "title": "You Will Fall",
+    "date": "2026-12-02",
+    "title": "System 21",
     "platforms": ["PC" ],
     "big": false
   },
@@ -617,24 +191,268 @@ export const RELEASES = [
     "platforms": ["Switch 2" ]
   },
   {
+    "date": "2026-12-02",
+    "title": "The Falconeer: Revolution Remaster",
+    "platforms": ["PS5", "Xbox Series X|S" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-02",
+    "title": "The Great Villainess: Strategy of Lily",
+    "platforms": ["PS5" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-02",
+    "title": "The Veil Express",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Tidy up the Backrooms",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Tidy Wizard: A Place For Every Plate",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Too Fun",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Zenless Zone Zero: Update 3.4 - The Finality of the Day",
+    "platforms": ["PS5", "PC" ],
+    "big": false
+  },
+  {
     "date": "2026-12-03",
     "title": "Aeterna Lucis",
-    "platforms": ["PC", "PS5", "Xbox Series X|S", "Switch" ]
+    "platforms": ["PC", "PS5", "Xbox Series X|S", "Switch" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Akashic Slingshot",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Apple Crumble",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-03",
+    "title": "BloodRush: Undying Wish",
+    "platforms": ["Xbox Series X|S" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Bloomies",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Chief? About That File...",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Click Bait",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Cronos: Lazarus",
+    "platforms": ["PC", "PS5", "Xbox Series X|S" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Debauchery & Magic",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Defenders of Cinderkeep",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Deliwhere?",
+    "platforms": ["PC" ],
+    "big": false
   },
   {
     "date": "2026-12-03",
     "title": "Dragon Quest Monsters: The Withered World",
-    "platforms": ["PC", "PS5", "Xbox Series X|S", "Switch", "Switch 2" ]
+    "platforms": ["PC", "PS5", "Xbox Series X|S", "Switch", "Switch 2" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Dumpster Gang",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Edge of Memories",
+    "platforms": ["PC", "PS5", "Xbox Series X|S" ],
+    "big": true
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Fall Up",
+    "platforms": ["PC", "PS5", "Xbox Series X|S", "Switch" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Freestyle Football 2",
+    "platforms": ["PC", "PS5", "Xbox Series X|S" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Hammer & Harvest: Dwarven Roots",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Maneki Mania Land",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Million Depth",
+    "platforms": ["Switch" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Mystical II: Forgotten Knowledge",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Polish Liquor Store Tidy Up",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-03",
+    "title": "PowerWash Simulator 2: Barbie Pack",
+    "platforms": ["PC", "PS5", "Xbox Series X|S" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Quadrillion Carrots",
+    "platforms": ["PC" ],
+    "big": false
   },
   {
     "date": "2026-12-03",
     "title": "Rayman Legends Retold",
-    "platforms": ["PS5", "Xbox Series X|S", "PC", "Switch 2" ]
+    "platforms": ["PS5", "Xbox Series X|S", "PC", "Switch 2" ],
+    "big": true
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Rayman Origins: Enhanced Edition",
+    "platforms": ["PC", "PS5", "Xbox Series X|S" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Sneaklings: Paint Hide & Seek",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Sombras: Negative Frames",
+    "platforms": ["PC", "PS5", "Xbox Series X|S" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Sort the Magic Potions: Tidy Up and Shelve",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Space Mechanic Simulator",
+    "platforms": ["Xbox Series X|S" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Step Theater",
+    "platforms": ["Switch" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-03",
+    "title": "The Dark Queen of Mortholme",
+    "platforms": ["PS5", "Xbox Series X|S" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Thief: The Dark Project Remastered",
+    "platforms": ["Switch", "PC", "PS5", "Xbox Series X|S" ],
+    "big": true
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Thief: The Dark Project Remastered - Digital Deluxe Edition",
+    "platforms": ["PC", "Xbox Series X|S", "PS5", "Switch" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Toñita",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Vanguard Valiants",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Waltz and Jam",
+    "platforms": ["PC", "PS5" ],
+    "big": false
   },
   {
     "date": "2026-12-03",
     "title": "Warhammer 40,000: Dawn of War IV",
-    "platforms": ["PC" ]
+    "platforms": ["PC" ],
+    "big": true
   },
   {
     "date": "2026-12-03",
