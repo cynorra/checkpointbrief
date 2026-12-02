@@ -4,7 +4,7 @@
 // entries here; past dates drop off the calendar automatically.
 // Auto-maintained by scripts/update-releases.mjs via Twitch IGDB API.
 
-export const CHECKED = "2026-12-01";
+export const CHECKED = "2026-12-02";
 
 const P = { PC: "PC", PS5: "PS5", XS: "Xbox Series X|S", NS: "Switch", NS2: "Switch 2" };
 
@@ -61,175 +61,13 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-02",
-    "title": "Airskipper",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-02",
-    "title": "Buy the Dip, Milady",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-02",
-    "title": "Cannon Keep",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-02",
-    "title": "Cecilia",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-02",
-    "title": "Cielle Is Not Happy",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-02",
-    "title": "Eight Legs, Seven Nights",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-02",
-    "title": "Emery Hearts",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-02",
-    "title": "Fieldmade",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-02",
-    "title": "Luma Island",
-    "platforms": ["PS5", "Xbox Series X|S" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-02",
-    "title": "Manifesto",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-02",
-    "title": "Mombo Combo Legacy",
-    "platforms": ["PC", "Xbox Series X|S", "PS5" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-02",
-    "title": "Night Machine",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-02",
-    "title": "Outlier",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-02",
-    "title": "Pistara",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-02",
-    "title": "Quiet Bloom",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-02",
-    "title": "Sam, We Talked About This",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-02",
-    "title": "Sheeple",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-02",
-    "title": "Ski Lines: Trail Map",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-02",
-    "title": "Slickwave",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-02",
-    "title": "Soulcery: Deck of Shadows",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-02",
-    "title": "System 21",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-02",
     "title": "The Ascent Ultimate Edition",
     "platforms": ["Switch 2" ]
   },
   {
-    "date": "2026-12-02",
-    "title": "The Falconeer: Revolution Remaster",
-    "platforms": ["PS5", "Xbox Series X|S" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-02",
-    "title": "The Great Villainess: Strategy of Lily",
-    "platforms": ["PS5" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-02",
-    "title": "The Veil Express",
+    "date": "2026-12-03",
+    "title": "28 Days Train Wreck Survivor",
     "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-02",
-    "title": "Tidy up the Backrooms",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-02",
-    "title": "Tidy Wizard: A Place For Every Plate",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-02",
-    "title": "Too Fun",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-02",
-    "title": "Zenless Zone Zero: Update 3.4 - The Finality of the Day",
-    "platforms": ["PS5", "PC" ],
     "big": false
   },
   {
@@ -252,6 +90,12 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-03",
+    "title": "Baggage Belt",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-03",
     "title": "BloodRush: Undying Wish",
     "platforms": ["Xbox Series X|S" ],
     "big": false
@@ -264,13 +108,37 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-03",
+    "title": "Bounty Hunters",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-03",
     "title": "Chief? About That File...",
     "platforms": ["PC" ],
     "big": false
   },
   {
     "date": "2026-12-03",
+    "title": "CitaDrill",
+    "platforms": ["PC", "Xbox Series X|S", "PS5" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Clanker Town",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-03",
     "title": "Click Bait",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Click the Stone",
     "platforms": ["PC" ],
     "big": false
   },
@@ -300,6 +168,12 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-03",
+    "title": "Dinghai: The Ocean Pillar",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-03",
     "title": "Dragon Quest Monsters: The Withered World",
     "platforms": ["PC", "PS5", "Xbox Series X|S", "Switch", "Switch 2" ],
     "big": false
@@ -307,6 +181,12 @@ export const RELEASES = [
   {
     "date": "2026-12-03",
     "title": "Dumpster Gang",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-03",
+    "title": "E.S.D.E.",
     "platforms": ["PC" ],
     "big": false
   },
@@ -324,6 +204,12 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-03",
+    "title": "For The Warp: Void Echoes",
+    "platforms": ["Xbox Series X|S", "PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-03",
     "title": "Freestyle Football 2",
     "platforms": ["PC", "PS5", "Xbox Series X|S" ],
     "big": false
@@ -336,8 +222,38 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-03",
+    "title": "Helios Horizon",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Holy Nest",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Hunger",
+    "platforms": ["PC" ],
+    "big": true
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Love Locks",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-03",
     "title": "Maneki Mania Land",
     "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Medieval Crafter: Blacksmith",
+    "platforms": ["Xbox Series X|S", "PS5" ],
     "big": false
   },
   {
@@ -354,6 +270,12 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-03",
+    "title": "Packfish",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-03",
     "title": "Polish Liquor Store Tidy Up",
     "platforms": ["PC" ],
     "big": false
@@ -362,6 +284,12 @@ export const RELEASES = [
     "date": "2026-12-03",
     "title": "PowerWash Simulator 2: Barbie Pack",
     "platforms": ["PC", "PS5", "Xbox Series X|S" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Pullfinity",
+    "platforms": ["PC" ],
     "big": false
   },
   {
@@ -380,6 +308,18 @@ export const RELEASES = [
     "date": "2026-12-03",
     "title": "Rayman Origins: Enhanced Edition",
     "platforms": ["PC", "PS5", "Xbox Series X|S" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Rip Me!",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-03",
+    "title": "San Bernardino",
+    "platforms": ["PC" ],
     "big": false
   },
   {
@@ -414,9 +354,21 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-03",
+    "title": "The Cup: Creature Card Battler",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-03",
     "title": "The Dark Queen of Mortholme",
     "platforms": ["PS5", "Xbox Series X|S" ],
     "big": false
+  },
+  {
+    "date": "2026-12-03",
+    "title": "The Wolf Among Us Remastered",
+    "platforms": ["Switch" ],
+    "big": true
   },
   {
     "date": "2026-12-03",
@@ -432,7 +384,25 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-03",
+    "title": "Thysiastery",
+    "platforms": ["Xbox Series X|S", "PS5", "Switch" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Titan Crew",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-03",
     "title": "Toñita",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Trucker Joe 2",
     "platforms": ["PC" ],
     "big": false
   },
@@ -456,8 +426,26 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-03",
+    "title": "While 1:",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-03",
     "title": "Xenoblade Chronicles 3 – Switch 2 Edition",
     "platforms": ["Switch 2" ]
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Zero Hour",
+    "platforms": ["PS5", "Xbox Series X|S" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Zombie Warz",
+    "platforms": ["PC" ],
+    "big": false
   },
   {
     "date": "2026-12-04",
