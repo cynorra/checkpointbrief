@@ -115,6 +115,12 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-05",
+    "title": "Newbie Dentist Simulator",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-05",
     "title": "Orbit 2D",
     "platforms": ["PC" ],
     "big": false
@@ -242,6 +248,12 @@ export const RELEASES = [
   {
     "date": "2026-12-07",
     "title": "Detonumber!",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-07",
+    "title": "Dig Up",
     "platforms": ["PC" ],
     "big": false
   },
@@ -505,19 +517,7 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-08",
-    "title": "Dragon Guardians",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-08",
     "title": "Drunken Goddess Reflux",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-08",
-    "title": "Duskcrawler Minesweeper RPG",
     "platforms": ["PC" ],
     "big": false
   },
