@@ -4,7 +4,7 @@
 // entries here; past dates drop off the calendar automatically.
 // Auto-maintained by scripts/update-releases.mjs via Twitch IGDB API.
 
-export const CHECKED = "2026-12-04";
+export const CHECKED = "2026-12-05";
 
 const P = { PC: "PC", PS5: "PS5", XS: "Xbox Series X|S", NS: "Switch", NS2: "Switch 2" };
 
@@ -96,54 +96,6 @@ export const RELEASES = [
     "note": "Switch 2 version"
   },
   {
-    "date": "2026-12-05",
-    "title": "Final Remedy",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-05",
-    "title": "Fortnite Infinite",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-05",
-    "title": "Mythical Whalers",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-05",
-    "title": "Newbie Dentist Simulator",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-05",
-    "title": "Orbit 2D",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-05",
-    "title": "Pink Light",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-05",
-    "title": "Planet No More",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-05",
-    "title": "Scrappy Craft",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
     "date": "2026-12-06",
     "title": "Crimson Banner: War of Liberation",
     "platforms": ["PC" ],
@@ -158,6 +110,12 @@ export const RELEASES = [
   {
     "date": "2026-12-06",
     "title": "Goblin Must Clean",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-06",
+    "title": "One Million Cubes",
     "platforms": ["PC" ],
     "big": false
   },
@@ -415,12 +373,6 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-07",
-    "title": "The Regreening",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-07",
     "title": "Tidy Town",
     "platforms": ["PC" ],
     "big": false
@@ -440,6 +392,12 @@ export const RELEASES = [
   {
     "date": "2026-12-07",
     "title": "Too Fun",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-07",
+    "title": "Too Many Roaches",
     "platforms": ["PC" ],
     "big": false
   },
@@ -517,7 +475,19 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-08",
+    "title": "Dragon Guardians",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-08",
     "title": "Drunken Goddess Reflux",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Duskcrawler Minesweeper RPG",
     "platforms": ["PC" ],
     "big": false
   },
@@ -571,6 +541,12 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-08",
+    "title": "Pizza Slice",
+    "platforms": ["PS5", "Xbox Series X|S" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-08",
     "title": "Pond Thing",
     "platforms": ["PC" ],
     "big": false
@@ -583,8 +559,20 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-08",
+    "title": "Seven Nexus",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-08",
     "title": "Summer for Ant",
     "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Teardown: Rally",
+    "platforms": ["PC", "PS5" ],
     "big": false
   },
   {
