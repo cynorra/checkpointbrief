@@ -151,6 +151,12 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-07",
+    "title": "Crimson Banner: War of Liberation",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-07",
     "title": "Dadi Kingdom",
     "platforms": ["PC" ],
     "big": false
@@ -566,7 +572,7 @@ export const RELEASES = [
   {
     "date": "2026-12-08",
     "title": "Thomas & Friends: Wonders of Sodor - Henry Add-On",
-    "platforms": ["PC", "PS5" ],
+    "platforms": ["PC" ],
     "big": false
   },
   {
