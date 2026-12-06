@@ -4,7 +4,7 @@
 // entries here; past dates drop off the calendar automatically.
 // Auto-maintained by scripts/update-releases.mjs via Twitch IGDB API.
 
-export const CHECKED = "2026-12-05";
+export const CHECKED = "2026-12-06";
 
 const P = { PC: "PC", PS5: "PS5", XS: "Xbox Series X|S", NS: "Switch", NS2: "Switch 2" };
 
@@ -94,42 +94,6 @@ export const RELEASES = [
     "title": "Monster Hunter Wilds",
     "platforms": ["Switch 2" ],
     "note": "Switch 2 version"
-  },
-  {
-    "date": "2026-12-06",
-    "title": "Crimson Banner: War of Liberation",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-06",
-    "title": "Fur Squadron Phoenix",
-    "platforms": ["Xbox Series X|S" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-06",
-    "title": "Goblin Must Clean",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-06",
-    "title": "One Million Cubes",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-06",
-    "title": "Oomi's Nook",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-06",
-    "title": "The New Denpa Men",
-    "platforms": ["Switch" ],
-    "big": false
   },
   {
     "date": "2026-12-07",
@@ -523,6 +487,12 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-08",
+    "title": "Little Bettas",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-08",
     "title": "Marathon: Symbiosis",
     "platforms": ["PC", "PS5", "Xbox Series X|S" ],
     "big": false
@@ -553,6 +523,12 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-08",
+    "title": "Raider Kid and the Ruby Chest",
+    "platforms": ["Xbox Series X|S", "PS5" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-08",
     "title": "Scrap Slot Arena",
     "platforms": ["PC" ],
     "big": false
@@ -572,7 +548,7 @@ export const RELEASES = [
   {
     "date": "2026-12-08",
     "title": "Teardown: Rally",
-    "platforms": ["PC", "PS5" ],
+    "platforms": ["PC", "PS5", "Xbox Series X|S" ],
     "big": false
   },
   {
@@ -585,6 +561,12 @@ export const RELEASES = [
     "date": "2026-12-08",
     "title": "The Glued",
     "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Thomas & Friends: Wonders of Sodor - Henry Add-On",
+    "platforms": ["PC", "PS5" ],
     "big": false
   },
   {
