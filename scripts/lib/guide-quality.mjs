@@ -1,3 +1,7 @@
+import { gateGuide } from "./content-quality.mjs";
+import { fileURLToPath as __f2p } from "node:url";
+import { dirname as __dn, join as __jn } from "node:path";
+const GUIDES_DIR = __jn(__dn(__f2p(import.meta.url)), "..", "..", "src", "content", "guides");
 // Quality validation rules specifically tailored for Checkpoint Brief (Gaming, GTA 6, Guides, AdSense).
 // Strictly rejects hallucinated statistics, first-person fictions, clickbait hype, gambling/leaks,
 // and ensures proper Markdown format with sources and AEO snippet.
@@ -163,6 +167,11 @@ export function validateGuide(frontmatter, markdownBody, options = {}) {
       }
     }
   }
+
+  // Content-quality gate (AdSense: no thin, stuffed or near-duplicate guides). Same module the audit tool uses.
+  const quality = gateGuide({ slug: frontmatter.slug || "", title: frontmatter.title || "", description: frontmatter.description || "", body: markdownBody }, GUIDES_DIR);
+  for (const e of quality.errors) errors.push(`Content quality: ${e}`);
+  for (const w of quality.warnings) if (typeof warnings !== "undefined") warnings.push(`Content quality: ${w}`);
 
   return {
     valid: errors.length === 0,
