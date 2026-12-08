@@ -2,11 +2,11 @@
 title: "GTA 6 Physical Edition: No Disc, Just a Download Code"
 description: "The boxed copy of GTA 6 has no disc, only a code to download the game. What that means for installs, resale and lending, and when the box is worth buying."
 published: 2026-10-20
-updated: 2026-10-29
+updated: 2026-12-09
 tool: gta6
 ---
 
-**The physical edition of GTA 6 does not include a disc. The box contains a code you redeem for the digital download.** Rockstar confirmed this in its pre-order details: "Physical copies of GTAVI will contain a code that can be redeemed for the digital download of the game. A disc will not be included in the box" ([Push Square](https://www.pushsquare.com/news/2026/06/gta-6-physical-edition-doesnt-come-with-discs-its-a-code-in-the-box)). Rockstar says boxes are expected at retailers from November 12, 2026, and that the codes inside can be used as soon as they are received ([Rockstar Support](https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions)).
+**The physical edition of GTA 6 does not include a disc. The box contains a code you redeem for the digital download.** Rockstar confirmed this in its pre-order details: "Physical copies of GTAVI will contain a code that can be redeemed for the digital download of the game. A disc will not be included in the box" ([Push Square](https://www.pushsquare.com/news/2026/06/gta-6-physical-edition-doesnt-come-with-discs-its-a-code-in-the-box)). Boxes reached retailers from November 12, 2026, ahead of the November 19 release, and Rockstar said the codes inside can be used as soon as they are received ([Rockstar Support](https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions)).
 
 ## What's in the box
 
@@ -33,11 +33,15 @@ Only the Standard Edition ($79.99) has a physical version. The Ultimate Edition 
 
 Once redeemed, a code-in-box copy behaves exactly like a digital purchase. It sits in your PlayStation or Xbox library and downloads like any other digital game.
 
+## Buying a box after launch
+
+Before you pay for a boxed copy, and especially a second-hand one, remember that the code is the product. A box whose code has been redeemed is worth nothing as a game. Buy sealed copies from a retailer you trust, keep the receipt, and redeem the code soon after purchase so that any problem shows up while a return is still possible. Make sure the box is for your console family: a PS5 code does not work on Xbox, and the reverse. Codes can also be tied to a store region, so check that the copy matches the region of your account.
+
 ## Why buy the box then?
 
 There are still a few good reasons:
 
-- **Price.** Retailers sometimes discount the physical copy, while console store prices rarely drop before launch.
+- **Price.** Retailers and console stores discount at different times, so compare both.
 - **Gifting.** A box is easier to wrap and give than a digital code.
 - **Payment.** You can pay in a store, use store credit or a retailer gift card.
 - **Collecting.** Some people simply want the case on the shelf.
@@ -45,7 +49,7 @@ There are still a few good reasons:
 ## Reasons to buy digital instead
 
 - **The GTA+ month.** Rockstar's free month of GTA+ is for digital pre-orders; it isn't mentioned for physical copies. See [GTA 6 pre-order bonuses](/guides/gta-6-pre-order-bonuses/).
-- **Pre-load timing.** A digital pre-order could start pre-loading on November 10 automatically. With a box, you need to have it in hand and redeem the code first.
+- **Convenience.** Digital pre-orders could pre-load from November 10; box buyers had to redeem the code first. For purchases today, both routes simply download the game.
 - **Ultimate Edition.** It's only sold digitally.
 
 ## How to redeem the code
@@ -58,7 +62,7 @@ Redeem it on the account you play on, because once redeemed the game is tied to 
 
 ## Why Rockstar chose this
 
-Take-Two's CEO has said the reason is that gaming is now "well over 90% digital" ([TechRadar](https://techradar.com/gaming/wondering-why-gta-6-is-a-code-in-a-box-take-two-ceo-says-its-because-gaming-is-now-well-over-90-percent-digital)). Fans criticized the decision ([TechRadar](https://techradar.com/gaming/gta-6-physical-copies-have-a-download-code-in-the-box-and-fans-arent-happy-the-biggest-game-to-ever-launch-and-thats-all-the-effort-youre-putting-in-for-physical)), and some retailers objected, but pre-orders continued. Rockstar has not explained further.
+Take-Two's CEO has said the reason is that gaming is now "well over 90% digital" ([TechRadar](https://techradar.com/gaming/wondering-why-gta-6-is-a-code-in-a-box-take-two-ceo-says-its-because-gaming-is-now-well-over-90-percent-digital)). Fans criticized the decision ([TechRadar](https://techradar.com/gaming/gta-6-physical-copies-have-a-download-code-in-the-box-and-fans-arent-happy-the-biggest-game-to-ever-launch-and-thats-all-the-effort-youre-putting-in-for-physical)), and some retailers objected, but sales went ahead. Rockstar has not explained further.
 
 ## Will there be a disc version later?
 

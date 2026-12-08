@@ -1,12 +1,12 @@
 ---
 title: "What Is GTA+? Rockstar's Subscription Explained"
-description: "GTA+ is Rockstar's monthly subscription for PS5 and Xbox Series X|S. What it includes today, the Games Library, the free month with GTA 6 and when to cancel."
+description: "GTA+ is Rockstar's monthly subscription for PS5 and Xbox Series X|S. What it includes today, the Games Library, the GTA 6 pre-order month and when to cancel."
 published: 2026-11-04
-updated: 2026-11-18
+updated: 2026-12-09
 tool: general
 ---
 
-**GTA+ is Rockstar's monthly subscription on PlayStation 5 and Xbox Series X|S. It gives you the GTA+ Games Library, a collection of older Rockstar games you can play while subscribed, plus monthly bonuses in GTA Online.** Digital pre-orders of GTA 6 come with one month free, which you can redeem right away ([Rockstar's announcement](https://www.businesswire.com/news/home/20260624539426/en/Rockstar-Games-Announces-Pre-Orders-for-Grand-Theft-Auto-VI)).
+**GTA+ is Rockstar's monthly subscription on PlayStation 5 and Xbox Series X|S. It gives you the GTA+ Games Library, a collection of older Rockstar games you can play while subscribed, plus monthly bonuses in GTA Online.** Digital pre-orders of GTA 6, before its November 19, 2026 release, came with one free month ([Rockstar's announcement](https://www.businesswire.com/news/home/20260624539426/en/Rockstar-Games-Announces-Pre-Orders-for-Grand-Theft-Auto-VI)).
 
 ## What you get
 
@@ -35,7 +35,7 @@ The main recurring GTA Online benefit is a monthly in-game cash payment of GTA$5
 <table>
 <thead><tr><th>If you…</th><th>Worth it?</th></tr></thead>
 <tbody>
-<tr><td>Only want the free month with your GTA 6 pre-order</td><td>Yes, then cancel before it renews</td></tr>
+<tr><td>Already redeemed the pre-order month</td><td>Cancel before it renews if you do not use it</td></tr>
 <tr><td>Play GTA Online regularly</td><td>Often, since the monthly cash and perks add up</td></tr>
 <tr><td>Want to play older Rockstar games</td><td>Only for as long as you're subscribed; the library changes</td></tr>
 <tr><td>Want something for GTA 6 itself</td><td>No, nothing for GTA 6 has been announced</td></tr>
@@ -45,19 +45,17 @@ The main recurring GTA Online benefit is a monthly in-game cash payment of GTA$5
 
 Titles you claim from the library stay playable only while the membership is active, so this is a rental, not a purchase.
 
-## The free month with GTA 6
+## The free month that came with GTA 6 pre-orders
 
-Rockstar says digital pre-orders of GTA 6 include a free month of GTA+ that is "instantly redeemable." In practice that means you can use it now, before GTA 6 launches, to play the library games. Two things to know:
+Rockstar's pre-order announcement offered a month of GTA+, redeemable immediately, with digital pre-orders. It was a pre-order incentive, so do not expect it when you buy the game now. If you did redeem it, two points still matter: the month runs from the day you redeemed it, and the subscription renews automatically unless you turn renewal off. Check your subscriptions page for the exact renewal date. See [GTA 6 pre-order bonuses](/guides/gta-6-pre-order-bonuses/) for the full list of what was offered.
 
-- **It's for digital pre-orders.** The announcement doesn't mention it for physical copies, and one outlet reports Xbox pre-orders don't receive it, so check the listing on your platform.
-- **The deadline is reported as before November 20.** Some sources say November 19. Check the store's terms before you buy.
-- **The clock starts when you redeem it.** If you'd rather use it later, check whether your store lets you hold the code.
+## Before you subscribe
 
-See [GTA 6 pre-order bonuses](/guides/gta-6-pre-order-bonuses/) for the full list.
+Work out which half of the membership you would actually use. If the draw is the older games, look at the current library list and compare a few months of fees with the price of buying the one or two titles you want outright; a bought game stays yours after you stop paying. If the draw is the online perks, remember they apply to the GTA V online mode, so they are only worth something in the weeks you play it. A simple habit works for either case: subscribe for one month, turn renewal off the same day, and resubscribe only if you miss it. Check the store page for your region first, since both the price and the offer can differ.
 
 ## Does GTA+ do anything in GTA 6?
 
-Not that Rockstar has announced. GTA 6 launches as a single-player game, and GTA+ benefits so far apply to GTA Online and the Games Library. If a new online mode arrives later, GTA+ could well be extended to it, but that's speculation. See [GTA 6 Online: is there multiplayer at launch?](/guides/gta-6-online/)
+Not that Rockstar has announced. GTA 6 launched as a single-player game, and GTA+ benefits so far apply to GTA Online and the Games Library. If a new online mode arrives later, GTA+ could well be extended to it, but that's speculation. See [GTA 6 Online: is there multiplayer at launch?](/guides/gta-6-online/)
 
 ## Do you need PlayStation Plus or Game Pass too?
 
@@ -79,6 +77,4 @@ Turning off auto-renew keeps the benefits until the end of the paid or free peri
 
 For related coverage, see our guide on [How to Clear PS5 Storage for GTA 6 Without Losing Saves](/guides/how-to-free-up-ps5-storage-for-gta-6/).
 
-For related coverage, see our guide on [Best PS5 M.2 SSDs 2026: Speed, Heatsinks, and Value](/guides/best-ps5-ssd-nvme-2026-buyers-guide/).
 
-For related coverage, see our guide on [PS5 Pro PSSR vs Native 4K: GTA 6 AI Upscaling Explained](/guides/ps5-pro-pssr-gta-6-ai-upscaling-explained/).

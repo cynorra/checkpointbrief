@@ -2,7 +2,7 @@
 title: "Video Game Releases in December 2026: Confirmed Dates"
 description: "Every game with a confirmed December 2026 release date, by platform: Dawn of War IV, Dragon Quest Monsters, Path of Exile 2's full release and more."
 published: 2026-11-07
-updated: 2026-11-18
+updated: 2026-12-09
 tool: releases
 ---
 
@@ -61,6 +61,10 @@ Five games land on Thursday, December 3, including Dawn of War IV, the first new
 ## Switch 2 keeps getting ports
 
 As in November, a large share of December's dates are Switch 2 versions of existing games: Monster Hunter Wilds, Xenoblade Chronicles 3 and The Ascent. If you've just bought a Switch 2, this is a good month to fill out the library.
+
+## How to use this list
+
+Treat the dates as of the day they were checked. Publishers move releases at short notice, and a store page can lag behind an announcement in either direction. Before pre-ordering, confirm the date on the publisher's own site and check which edition you are looking at, because early access offers can make one list show an earlier day than another. If you play on one console, filter by the platform column first: several titles here are ports of games that came out elsewhere earlier, so you may already own them.
 
 ## Why the second half is empty
 

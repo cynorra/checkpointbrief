@@ -2,7 +2,7 @@
 title: "GTA 6 Age Rating: ESRB Mature 17+ Explained for Parents"
 description: "GTA 6 is rated M for Mature 17+ by the ESRB. What the content descriptors mean, how the rating compares to GTA V and how to use console parental controls."
 published: 2026-11-02
-updated: 2026-11-18
+updated: 2026-12-09
 tool: gta6
 ---
 
@@ -35,7 +35,7 @@ One listing also shows an **In-Game Purchases** notice. That matters for parents
 
 ## Is there gambling?
 
-The current ratings don't include a gambling descriptor. That suggests there are no playable casino games in the base game, but it isn't a confirmation, and ratings can't say anything about an online mode that hasn't launched yet.
+The current ratings don't include a gambling descriptor. That suggests there are no playable casino games in the base game, but it isn't a confirmation, and ratings can't say anything about an online mode, which had not been announced when this page was last checked.
 
 ## How it compares to GTA V
 
@@ -45,11 +45,11 @@ GTA V was also rated M by the ESRB and 18 by PEGI in Europe. GTA 6 lands in the 
 
 The ESRB rating is advice, not a law in the US, and the PEGI 18 rating is enforced differently from country to country. Neither tells a family what is right for one particular teenager. The descriptors above are the honest summary: frequent realistic violence, strong language, sexual content and drug use. If you wouldn't be comfortable with your teen watching a film with those descriptors, that's a reasonable guide. Many parents play the first hours with their teen first, or watch gameplay together before deciding.
 
-## Things parents can do before launch
+## What parents can do now that it is out
 
 1. **Set up a family account** on PlayStation or Xbox so the child has their own profile with an age limit.
 2. **Block purchases** or require a password for them, because the game is reported to have in-game purchases.
-3. **Limit play time and online chat.** Both consoles let you restrict communication with other players, relevant if an online mode arrives later (if an online mode is announced).
+3. **Limit play time and online chat.** Both consoles let you restrict communication with other players, which matters if an online mode is added later.
 4. **Talk about it.** A short conversation about what the game contains is often more effective than a block alone.
 
 ## Parental controls on each console
@@ -65,6 +65,10 @@ The ESRB rating is advice, not a law in the US, and the PEGI 18 rating is enforc
 </div>
 
 On both consoles you can block games above a chosen age rating, so an M-rated game won't launch on a child's profile without a parent's approval.
+
+## If the game is already in the house
+
+The game was released on November 19, 2026, so many families are dealing with it after the purchase. Age limits work on the child's profile, not on the disc or the download: if the game is installed on a shared console, check which profile the child signs in with and whether that profile has a rating limit. A parent's own account stays unrestricted, so protect it with a passcode. If a child bought the game with a gift card or store credit, the console's purchase history shows when and under which account, and the family settings can require approval for the next purchase.
 
 ## Our approach
 
