@@ -18,11 +18,20 @@ function walk(dir) {
   });
 }
 
+// A link to a retired URL that public/_redirects forwards is not broken (live guides may still carry it).
+const redirected = new Set(
+  existsSync(join(DIST, "_redirects"))
+    ? readFileSync(join(DIST, "_redirects"), "utf8").split("
+").map((l) => l.trim().split(/\s+/)[0]).filter((u) => u?.startsWith("/"))
+    : [],
+);
+
 if (existsSync(DIST)) {
   for (const file of walk(DIST)) {
     const html = readFileSync(file, "utf8");
     for (const [, href] of html.matchAll(/href="(\/[^"#?]*)/g)) {
       if (href.startsWith("//")) continue;
+      if (redirected.has(href)) continue;
       const target = join(DIST, href);
       const ok = href.endsWith("/") ? existsSync(join(target, "index.html")) : existsSync(target);
       if (!ok) problems.push(`${file.replace(DIST, "/")} -> ${href}`);
