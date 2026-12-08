@@ -78,7 +78,7 @@ For outages during launch week, see [PlayStation Network status](https://status.
 - **Update early.** Turn the console on a few hours before your unlock time and let it install any update.
 - **Plan around your own clock.** If midnight is a work night for you, remember the game stays installed and ready, so there's no rush to play at 12:00 a.m. sharp.
 
-For the date and the story behind the two delays, see the [GTA 6 release date guide](/guides/gta-6-release-date/), and for a live timer, the [GTA 6 countdown](/gta-6/).
+For the date and the story behind the two delays, see the [GTA 6 release date guide](/guides/gta-6-release-date/), and for the current state of the game, the [GTA 6 hub](/gta-6/).
 
 ## Official Sources and Verification
 

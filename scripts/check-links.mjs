@@ -21,8 +21,7 @@ function walk(dir) {
 // A link to a retired URL that public/_redirects forwards is not broken (live guides may still carry it).
 const redirected = new Set(
   existsSync(join(DIST, "_redirects"))
-    ? readFileSync(join(DIST, "_redirects"), "utf8").split("
-").map((l) => l.trim().split(/\s+/)[0]).filter((u) => u?.startsWith("/"))
+    ? readFileSync(join(DIST, "_redirects"), "utf8").split(String.fromCharCode(10)).map((l) => l.trim().split(/\s+/)[0]).filter((u) => u?.startsWith("/"))
     : [],
 );
 
