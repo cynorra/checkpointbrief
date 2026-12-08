@@ -5,11 +5,10 @@
 
 export const PAGE_DATES = {
   "/": { published: "2026-10-18" },
-  "/gta-6/": { published: "2026-10-18" },
-  "/gta-6/countdown/": { published: "2026-10-18" },
+  "/gta-6/": { published: "2026-10-18", updated: "2026-12-09" },
   "/release-dates/": { published: "2026-10-18" },
   "/free-games/": { published: "2026-10-18" },
-  "/guides/": { published: "2026-10-18" },
+  "/guides/": { published: "2026-10-18", updated: "2026-12-09" },
   "/about/": { published: "2026-10-18" },
   "/author/eren-simsir/": { published: "2026-10-18" },
   "/contact/": { published: "2026-10-18" },

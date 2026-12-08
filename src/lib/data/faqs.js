@@ -1,12 +1,12 @@
 // FAQ answers shown on hub pages and emitted as FAQPage schema. Keep answers
 // short, plain text and consistent with the data modules.
 export const GTA6_FAQ = [
-  { q: "When does GTA 6 come out?", a: "November 19, 2026, on PlayStation 5 and Xbox Series X|S. It unlocks at midnight local time in every region, and digital pre-loading opened November 10." },
+  { q: "When does GTA 6 come out?", a: "It is out now. GTA 6 was released on November 19, 2026, on PlayStation 5 and Xbox Series X|S." },
   { q: "How much is GTA 6?", a: "$79.99 for the Standard Edition and $99.99 for the Ultimate Edition in the US." },
-  { q: "Is GTA 6 on PC?", a: "Not at launch. No PC version or PC date has been announced." },
+  { q: "Is GTA 6 on PC?", a: "No. It launched on consoles only, and no PC version or date had been announced as of December 9, 2026." },
   { q: "Is GTA 6 on PS4 or Xbox One?", a: "No. It's only on PS5 and Xbox Series X|S." },
   { q: "Does the physical edition have a disc?", a: "No. The box contains a download code for your console." },
-  { q: "Does GTA 6 have online multiplayer at launch?", a: "Rockstar sells GTA 6 as a single-player game and hasn't announced an online mode or a date for one." },
+  { q: "Does GTA 6 have online multiplayer?", a: "Not at launch. It was released as a single-player game, and no online mode date had been announced as of December 9, 2026." },
 ];
 
 export const FREE_GAMES_FAQ = [

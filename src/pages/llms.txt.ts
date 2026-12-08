@@ -2,7 +2,7 @@ import type { APIRoute } from "astro";
 import { getCollection } from "astro:content";
 import { SITE, AUTHOR } from "../site.config.js";
 import { TOPICS } from "../lib/topics.js";
-import { FACTS, RELEASE_DATE, UPDATED } from "../lib/data/gta6.js";
+import { FACTS, UPDATED } from "../lib/data/gta6.js";
 
 // A plain-text map of the site for AI assistants and answer engines (llmstxt.org).
 export const GET: APIRoute = async () => {
@@ -17,7 +17,6 @@ export const GET: APIRoute = async () => {
 ## Sections
 
 ${TOPICS.map((t) => `- [${t.name}](${u(t.href)}): ${t.blurb}`).join("\n")}
-- [GTA 6 countdown](${u("/gta-6/countdown/")}): days, hours and minutes until ${RELEASE_DATE}.
 
 ## GTA 6 confirmed facts (checked ${UPDATED})
 

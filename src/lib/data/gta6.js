@@ -4,7 +4,7 @@
 
 // The date the facts below were last checked against their sources. Change it only after a real check:
 // it was `new Date()` before, which stamped every build as "checked today" and, in CI, evaluated to 1970-01-01.
-export const UPDATED = "2026-11-11";
+export const UPDATED = "2026-12-09";
 
 /** "Now" for server-rendered pages. Guards against a frozen or invalid build clock (shows after-release state instead of a nonsense countdown). */
 export function buildNow() {
@@ -27,10 +27,9 @@ export const FACTS = [
   { label: "Standard Edition", value: "$79.99", source: "notebookcheckPrice" },
   { label: "Ultimate Edition", value: "$99.99", source: "notebookcheckPrice" },
   { label: "Pre-orders opened", value: "June 25, 2026", source: "rockstarPreorderPR" },
-  { label: "Release time", value: "Midnight local time on November 19, 2026, in all regions, on both consoles", source: "rockstarTimes" },
-  { label: "Digital pre-load", value: "From November 10, 2026: PS5 at midnight local time, Xbox Series X|S at 12 a.m. GMT", source: "rockstarTimes" },
-  { label: "Pre-load size", value: "Up to 212 GB, depending on the device", source: "rockstarPreloadFaq" },
-  { label: "Physical copies", value: "In stores from November 12, 2026; a download code in the box, no disc", source: "rockstarEditions" },
+  { label: "Day-one sales", value: "$3.79 billion in worldwide retail sales on November 19 (company estimate)", source: "takeTwoLaunch" },
+  { label: "Pre-release sales", value: "32.5 million units, according to Take-Two", source: "takeTwoLaunch" },
+  { label: "Physical copies", value: "A download code in the box, no disc", source: "rockstarEditions" },
   { label: "Setting", value: "The state of Leonida, including Vice City", source: "rockstarVI" },
   { label: "Protagonists", value: "Jason Duval and Lucia Caminos", source: "wikiVI" },
   { label: "Developer and publisher", value: "Rockstar Games (Take-Two Interactive)", source: "wikiVI" },
@@ -79,12 +78,13 @@ export const TIMELINE = [
   { date: "2026-11-10", event: "Digital pre-loading opens: midnight local time on PS5, 12 a.m. GMT on Xbox Series X|S.", source: "rockstarTimes" },
   { date: "2026-11-12", event: "Physical copies (download codes, no disc) reach retailers.", source: "rockstarEditions" },
   { date: "2026-11-19", event: "Launch on PlayStation 5 and Xbox Series X|S.", source: "rockstarVI" },
+  { date: "2026-11-20", event: "Take-Two reports $3.79 billion in day-one retail sales.", source: "takeTwoLaunch" },
 ].sort((a, b) => a.date.localeCompare(b.date));
 
 /** Reported but not confirmed by Rockstar. Pages must label these as unconfirmed. */
 export const RUMORS = [
-  { claim: "A PC version will follow in 2027.", status: "Unconfirmed. Take-Two has said PC players are not the launch audience; no PC date has been announced.", source: "takeTwoPC" },
-  { claim: "GTA Online for GTA 6 will be available at launch.", status: "Unconfirmed. Rockstar has not said when online play arrives.", source: "gamesradarVI" },
+  { claim: "A PC version will follow in 2027.", status: "Unconfirmed. No PC version or date had been announced when we checked.", source: "takeTwoPC" },
+  { claim: "An online mode will arrive in 2027.", status: "Unconfirmed. The game launched as single-player and Rockstar had given no online date when we checked.", source: "gameverseOnline" },
 ];
 
 /** Whole days from `now` until local midnight on `dateStr` (YYYY-MM-DD). */

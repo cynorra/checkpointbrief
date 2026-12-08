@@ -5,6 +5,8 @@
 const CURRENT_CHECKED = "2026-11-11";
 
 export const SOURCES = {
+  takeTwoLaunch: { label: "Take-Two: Grand Theft Auto VI shatters entertainment box office records (Nov 20, 2026)", href: "https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records", checked: "2026-12-09" },
+  gameverseOnline: { label: "Gameverse: GTA 6 multiplayer, no online or co-op at launch", href: "https://gameverse.app/blog/gta-6-multiplayer", checked: "2026-12-09" },
   rockstarVI: { label: "Rockstar Games: Grand Theft Auto VI official page", href: "https://www.rockstargames.com/VI", checked: CURRENT_CHECKED },
   rockstarTimes: { label: "Rockstar Support: GTA VI regional pre-load and release times on PS5 and Xbox Series X|S (updated Nov 3, 2026)", href: "https://support.rockstargames.com/articles/29jV3Cv2cCgvwM1XgtMO5o/grand-theft-auto-vi-regional-pre-load-and-release-times-on-playstation-5-and-xbox-series-x-or-s", checked: CURRENT_CHECKED },
   rockstarPreloadFaq: { label: "Rockstar Support: GTA VI Pre-Load FAQ (updated Nov 3, 2026)", href: "https://support.rockstargames.com/articles/7nPqOA2uCbpEQHXx7KVrYd/grand-theft-auto-vi-pre-load-faq", checked: CURRENT_CHECKED },
