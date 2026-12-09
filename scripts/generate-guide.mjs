@@ -17,6 +17,7 @@ import https from "node:https";
 import { loadEnv } from "vite";
 import { ZERO_CLICK_TOPIC_BANK } from "./lib/topic-bank.mjs";
 import { validateGuide } from "./lib/guide-quality.mjs";
+import { evidenceProblems, brokenSources } from "./lib/evidence-checks.mjs";
 
 const env = { ...loadEnv("production", process.cwd(), ""), ...process.env };
 const GEMINI_API_KEY = env.GEMINI_API_KEY;
@@ -173,7 +174,13 @@ EDITORIAL QUALITY MANDATES:
    - Reference site hubs where appropriate: [GTA 6 hub](/gta-6/), [GTA 6 countdown](/gta-6/countdown/), [Release date calendar](/release-dates/), [Free games tracker](/free-games/).
 8. EXTERNAL CITATIONS:
    - Use direct Markdown links to official sources (Rockstar Games, PlayStation, Xbox, Epic Games). Only link to pages you are confident exist (support-site root pages are safer than guessed deep links).
-9. WORD CHOICE: Never use the words "torrent", "cracked", "pirated", "keygen" or "warez" anywhere, even when warning readers. Say "unofficial downloads" or "unlicensed copies" instead. Never use the words "guaranteed" or "insane".
+9. EVIDENCE RULES (a review of sister sites found invented tables and wrong numbers):
+   - State a release date, price, spec, patch number or error code as fact only if it appears in the CONTEXT & ACCURACY block or a source you link. Otherwise say it is unconfirmed, or give a range.
+   - Label rumors and leaks as rumors and name who reported them; never present them as confirmed.
+   - No durability or "up to N%" style claims, no plain-text LaTeX, no commanding language ("never", "must", "mandate") beyond real platform requirements.
+   - Every link in the sources section must be a page you are sure exists; dead links are rejected.
+   - The slug must describe the same topic as the title.
+10. WORD CHOICE: Never use the words "torrent", "cracked", "pirated", "keygen" or "warez" anywhere, even when warning readers. Say "unofficial downloads" or "unlicensed copies" instead. Never use the words "guaranteed" or "insane".
 
 FORMAT REQUIRED:
 Return ONLY valid raw Markdown with frontmatter:
@@ -430,6 +437,12 @@ async function generateWithRetry(topic, targetDate, maxAttempts = MAX_ATTEMPTS_P
       );
       let body = fmMatch[2].replace(/\r\n/g, "\n").trim();
       const validation = validateGuide(fm, body, { existingArticles: existingGuidesSummary });
+      // Evidence rules (shared with materialguides): LaTeX, commanding voice, unsourced durability or percentage claims,
+      // slug/title mismatch and dead source links are hard errors, so the draft is regenerated with this feedback.
+      for (const e of [...evidenceProblems(fm, body, topic.slug, { brands: false }), ...(await brokenSources(body))]) {
+        validation.errors.push(`Evidence: ${e}`);
+        validation.valid = false;
+      }
       if (!validation.valid) {
         console.warn(`[Quality Reject] Guide failed validation:`);
         for (const err of validation.errors) console.warn(`  - ${err}`);

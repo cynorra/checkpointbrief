@@ -49,3 +49,14 @@ test("epic feed parser keeps only 100%-off titles and splits now vs next", () =>
   // After the window closes, nothing is "current".
   assert.equal(parseFreeGames(feed, new Date("2026-10-23T00:00:00Z")).current.length, 0);
 });
+
+import { evidenceProblems, brokenSources } from "../scripts/lib/evidence-checks.mjs";
+test("checkpointbrief evidence gate: slug/title, LaTeX and unsourced claims", async () => {
+  const fm = { title: "Rockstar Account 2-Step Verification: How to Set It Up", description: "Set up two-step verification." };
+  assert.equal(evidenceProblems(fm, "Text.", "how-to-secure-rockstar-social-club-2fa-guide").length, 1);
+  assert.equal(evidenceProblems(fm, "Text.", "rockstar-account-2-step-verification").length, 0);
+  assert.equal(evidenceProblems(fm, "Pay = $$\text{x}$$").length, 1);
+  assert.equal(evidenceProblems(fm, "The account stays safe up to 90% longer.").length, 1);
+  const out = await brokenSources("x\n\n## Official Sources and Verification\n\n- [A](https://a.example/x), A.", async () => ({ status: 404 }));
+  assert.equal(out.length, 1);
+});
