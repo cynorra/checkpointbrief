@@ -4,7 +4,7 @@
 // entries here; past dates drop off the calendar automatically.
 // Auto-maintained by scripts/update-releases.mjs via Twitch IGDB API.
 
-export const CHECKED = "2026-12-08";
+export const CHECKED = "2026-12-09";
 
 const P = { PC: "PC", PS5: "PS5", XS: "Xbox Series X|S", NS: "Switch", NS2: "Switch 2" };
 
@@ -96,254 +96,26 @@ export const RELEASES = [
     "note": "Switch 2 version"
   },
   {
-    "date": "2026-12-09",
-    "title": "Abyss Haul",
+    "date": "2026-12-10",
+    "title": "10 Million Cubes",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-09",
-    "title": "Adventures in Tower Defence Land",
+    "date": "2026-12-10",
+    "title": "10 Million Pixels",
     "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Aftermath: Bunker Trader",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Asana",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Attention Deficit: A story about ADHD",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Books & Blood",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Braveforce: The Lost Dominion of the Void",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Deeper Still",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Find All 10: Greece",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-09",
-    "title": "FPV Military Kamikaze Drone Simulator",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Furry Came-a-Lot",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-09",
-    "title": "HavenCraft",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Inn Over Your Head",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Iwanu ga Hana",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Knit Knit: Tidy Up Together",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-09",
-    "title": "MAR: Millions Are Rising",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-09",
-    "title": "March of the Kingdom",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Merry Crisis",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Moove",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-09",
-    "title": "OneMore",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Pages of Tomorrow",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Parcel Simulator",
-    "platforms": ["Xbox Series X|S", "PS5" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Perfectly Folded",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Raftcraft",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Redressement",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Rig'n'Roll: Gold",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Roll Arena",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-09",
-    "title": "ScreenBreak",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Sugar Lies",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Superpanel",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Sweetie's Motel",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Theatre of War: Rearmed",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Tinker's Ascent",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Tiny RTS",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Trebuchet Hold'em",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Ultracapitalism",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Warframe: Tau",
-    "platforms": ["PC", "Switch", "PS5", "Xbox Series X|S" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-09",
-    "title": "We Need More Nails",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Winter Whiskers",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Wish Upon a Llama",
-    "platforms": ["PC", "Xbox Series X|S", "Switch", "PS5" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Yamigatari: For3st",
-    "platforms": ["Xbox Series X|S", "PS5" ],
     "big": false
   },
   {
     "date": "2026-12-10",
     "title": "4:AM",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-10",
+    "title": "999 Seconds! Survivors",
     "platforms": ["PC" ],
     "big": false
   },
@@ -361,6 +133,12 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-10",
+    "title": "Airsoft Online",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-10",
     "title": "An Eggcellent Sorting Game",
     "platforms": ["PC" ],
     "big": false
@@ -368,6 +146,12 @@ export const RELEASES = [
   {
     "date": "2026-12-10",
     "title": "Angelian Trigger",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Army Factory",
     "platforms": ["PC" ],
     "big": false
   },
@@ -385,9 +169,45 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-10",
+    "title": "Beautiful Freaks of the Desert",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Bloody Cleanup Togheter",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Boxing Tycoon",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Calibration Sequence",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Cash & Stash: A Vaultkeeper Story",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-10",
     "title": "Cat Me If You Can",
     "platforms": ["Xbox Series X|S", "Switch" ],
     "big": false
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Citystate Metropolis",
+    "platforms": ["PC" ],
+    "big": true
   },
   {
     "date": "2026-12-10",
@@ -397,7 +217,37 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-10",
+    "title": "Dark Age Dinos",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-10",
+    "title": "DataCenter Tycoon",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Delivery Claus: Santa Saves Christmas",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Desktop Plinko",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-10",
     "title": "Dibaro: CryptoHunter Dice Battle Royal",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Dieathlon",
     "platforms": ["PC" ],
     "big": false
   },
@@ -415,6 +265,18 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-10",
+    "title": "Dragon's Brew",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Dustronauts",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-10",
     "title": "Fall, Fall, Fall for you",
     "platforms": ["PC" ],
     "big": false
@@ -422,6 +284,12 @@ export const RELEASES = [
   {
     "date": "2026-12-10",
     "title": "Find Kittens 12: Cave Town",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Geareo",
     "platforms": ["PC" ],
     "big": false
   },
@@ -445,6 +313,12 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-10",
+    "title": "Halver",
+    "platforms": ["Xbox Series X|S", "PS5" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-10",
     "title": "Hoop Dynasty: Rise of a Legend",
     "platforms": ["PC" ],
     "big": false
@@ -457,7 +331,25 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-10",
+    "title": "Jolly Good: Tea and Scones",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Jumplife",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-10",
     "title": "Just Until Morning",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Kingside Break",
     "platforms": ["PC" ],
     "big": false
   },
@@ -481,14 +373,68 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-10",
+    "title": "Mad Games Tycoon 2",
+    "platforms": ["Xbox Series X|S" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Meltdown Crew",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Night of the Living Toys",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-10",
     "title": "Ninja Baseball League-Man: Bases Loaded",
     "platforms": ["PC", "PS5", "Xbox Series X|S" ],
     "big": false
   },
   {
     "date": "2026-12-10",
+    "title": "Not My Dad",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Outcity",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Panzer Planet",
+    "platforms": ["Switch", "PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Paperworks",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-10",
     "title": "Parasite Core",
     "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Petri Party",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Picross S Climax",
+    "platforms": ["Switch" ],
     "big": false
   },
   {
@@ -517,7 +463,25 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-10",
+    "title": "Red Door: Horror Maze",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Red Rising",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-10",
     "title": "Ruff Day",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Runz",
     "platforms": ["PC" ],
     "big": false
   },
@@ -529,8 +493,26 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-10",
+    "title": "Schedule I",
+    "platforms": ["Xbox Series X|S" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-10",
     "title": "Shikhondo: Blue Pieta",
     "platforms": ["Switch", "PS5" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Snowballz",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Spray to Grail",
+    "platforms": ["PC" ],
     "big": false
   },
   {
@@ -542,6 +524,12 @@ export const RELEASES = [
   {
     "date": "2026-12-10",
     "title": "SuperCitycon",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-10",
+    "title": "That Damn Grass",
     "platforms": ["PC" ],
     "big": false
   },
@@ -559,6 +547,42 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-10",
+    "title": "The Story of Mikagoyama",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Tinker Islands",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Tiny Fortress",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Torii: Beyond the Gates",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Welcome, [Employee Name]",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Who the Hell Opened the Portal?!",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-10",
     "title": "Wilder World: Super Early Access",
     "platforms": ["PC" ],
     "big": false
@@ -566,7 +590,7 @@ export const RELEASES = [
   {
     "date": "2026-12-10",
     "title": "Winter Resort Simulator 3",
-    "platforms": ["PC" ],
+    "platforms": ["PC", "Xbox Series X|S", "PS5" ],
     "big": false
   },
   {
