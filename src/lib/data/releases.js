@@ -202,6 +202,12 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-11",
+    "title": "Gofoot",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-11",
     "title": "Golf Orbit",
     "platforms": ["PC" ],
     "big": false
@@ -365,6 +371,12 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-11",
+    "title": "Red Life",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-11",
     "title": "Rest in Order: Cozy Tomb Tidy Up",
     "platforms": ["PC" ],
     "big": false
@@ -509,12 +521,6 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-14",
-    "title": "Get to Work, Gnomes! Christmas Factory",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-14",
     "title": "Gone Digging",
     "platforms": ["PC" ],
     "big": false
@@ -534,12 +540,6 @@ export const RELEASES = [
   {
     "date": "2026-12-14",
     "title": "Los Cuentos de Frox",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-14",
-    "title": "Minato",
     "platforms": ["PC" ],
     "big": false
   },
