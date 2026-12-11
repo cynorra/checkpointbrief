@@ -322,6 +322,12 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-14",
+    "title": "Recently Extinct",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-14",
     "title": "Silver Palace",
     "platforms": ["PC", "PS5" ],
     "big": true
@@ -617,7 +623,7 @@ export const RELEASES = [
   {
     "date": "2026-12-16",
     "title": "Haul Yeah!",
-    "platforms": ["PS5", "Xbox Series X|S" ],
+    "platforms": ["PS5" ],
     "big": false
   },
   {
