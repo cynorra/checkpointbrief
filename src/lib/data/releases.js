@@ -298,12 +298,6 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-14",
-    "title": "Natsuno-Kanata: Prologue",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-14",
     "title": "Noema",
     "platforms": ["PC" ],
     "big": false
@@ -623,7 +617,7 @@ export const RELEASES = [
   {
     "date": "2026-12-16",
     "title": "Haul Yeah!",
-    "platforms": ["PS5" ],
+    "platforms": ["PS5", "Xbox Series X|S" ],
     "big": false
   },
   {
