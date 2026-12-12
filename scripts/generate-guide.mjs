@@ -17,7 +17,12 @@ import https from "node:https";
 import { loadEnv } from "vite";
 import { ZERO_CLICK_TOPIC_BANK } from "./lib/topic-bank.mjs";
 import { validateGuide } from "./lib/guide-quality.mjs";
-import { evidenceProblems, brokenSources } from "./lib/evidence-checks.mjs";
+import { evidenceProblems, brokenSources, deadLinks } from "./lib/evidence-checks.mjs";
+
+// Publishers a guide may link to. Anything else is treated as invented (the model made up rockstarfunds.com and similar).
+const TRUSTED_HOSTS = ["rockstargames.com", "playstation.com", "xbox.com", "microsoft.com", "nintendo.com", "nintendo.co.jp",
+  "epicgames.com", "store.epicgames.com", "steampowered.com", "take2games.com", "sec.gov", "eurogamer.net", "ign.com",
+  "gamespot.com", "polygon.com", "theverge.com", "rtings.com", "hdmi.org", "cisa.gov", "ftc.gov", "nvidia.com", "amd.com", "igdb.com", "wikipedia.org"];
 
 const env = { ...loadEnv("production", process.cwd(), ""), ...process.env };
 const GEMINI_API_KEY = env.GEMINI_API_KEY;
@@ -439,7 +444,7 @@ async function generateWithRetry(topic, targetDate, maxAttempts = MAX_ATTEMPTS_P
       const validation = validateGuide(fm, body, { existingArticles: existingGuidesSummary });
       // Evidence rules (shared with materialguides): LaTeX, commanding voice, unsourced durability or percentage claims,
       // slug/title mismatch and dead source links are hard errors, so the draft is regenerated with this feedback.
-      for (const e of [...evidenceProblems(fm, body, topic.slug, { brands: false }), ...(await brokenSources(body))]) {
+      for (const e of [...evidenceProblems(fm, body, topic.slug, { brands: false, trustedHosts: TRUSTED_HOSTS }), ...(await brokenSources(body)), ...(await deadLinks(body))]) {
         validation.errors.push(`Evidence: ${e}`);
         validation.valid = false;
       }

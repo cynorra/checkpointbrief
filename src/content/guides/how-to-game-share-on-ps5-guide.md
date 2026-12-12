@@ -2,6 +2,7 @@
 title: "How to Game Share on PS5 for GTA 6: Setup and Rules"
 description: "Learn how to share digital copies of Grand Theft Auto 6 on PS5 using Console Sharing and Offline Play, including concurrent access rules and license limits."
 published: 2026-12-10
+updated: 2026-12-12
 tool: general
 ---
 **Sony’s Console Sharing and Offline Play feature allows two PlayStation 5 users to access a single digital copy of Grand Theft Auto 6 simultaneously, provided the owning account designates the secondary console as primary and the main owner plays while connected to the internet.** Navigating account activations, network dependencies, and the hefty 212 GB storage footprint requires precise configuration to avoid license locks during gameplay.
@@ -24,11 +25,11 @@ Once enabled, any other local user profile created on that specific console gain
 
 Game sharing relies on a specific division between online license checks and offline entitlements. When the purchasing account enables Console Sharing and Offline Play on a friend's PS5, that secondary console can play the shared digital title even when offline or when signed into a different user profile. 
 
-However, the original purchaser must adhere to strict operational rules to maintain concurrent play:
+However, the original purchaser should know how the two consoles split access:
 
 * **The Purchaser's Network Requirement:** The account that bought the game must remain connected to PlayStation Network (PSN) while playing on their own console. The system continuously pings Sony servers to validate ownership since the offline license resides on the primary-designated console.
 * **Profile Separation:** The purchasing account cannot log into a third console and play simultaneously. Only two distinct playback points exist: the primary-activated console (running under any local profile) and the purchaser's personal console (running under the purchasing profile while online).
-* **Physical Box Caveats:** Retail copies of Grand Theft Auto 6 for PS5 contain a digital download code inside the box rather than a physical optical disc. Consequently, disc-swapping methods of sharing are entirely unavailable; the license is permanently tied to the redeeming PSN account.
+* **Physical Box Caveats:** The boxed edition of GTA 6 has no disc, only a download code ([details](/guides/gta-6-physical-edition-no-disc/)). Once the code is redeemed, the game belongs to that PSN account, so lending a disc is not an option and console sharing is the only way to share it.
 
 ## Game Sharing Configuration Matrix
 
@@ -45,9 +46,9 @@ Sharing digital access requires sharing account credentials or logging into a se
 
 To secure an account during game sharing configuration:
 
-1. Navigate to **Settings > Users and Accounts > Security**.
-2. Enable **Require Passcode at Checkout** to prevent unintended transactions on stored credit cards or PayPal accounts.
-3. Enforce **2-Step Verification** via SMS or an authenticator app to block unauthorized remote logins.
+1. In your account's payment or purchase settings, turn on the option that asks for a password or passcode at checkout, so nobody can buy with your stored card or PayPal.
+2. Turn on **2-Step Verification** in **Settings > Users and Accounts > Account > Security**, with an authenticator app or text message.
+3. Change your password afterwards if you typed it on a console you do not own.
 4. Avoid storing credit card information permanently on secondary consoles; instead, fund the wallet using redeemable PSN gift cards when purchasing downloadable content or expansions.
 
 If sharing arrangements end, the purchasing account can remotely deactivate consoles by visiting the official PlayStation Account Management portal in a web browser, selecting device management, and revoking all activations. This action immediately revokes offline access for secondary users until a new physical activation occurs.
@@ -55,4 +56,4 @@ If sharing arrangements end, the purchasing account can remotely deactivate cons
 ## Official Sources and Verification
 
 - **[PlayStation Support]:** [Console Sharing and Offline Play Guide](https://www.playstation.com/en-us/support/account/ps5-console-sharing-offline-play/) – Official documentation detailing account activation rules, offline limitations, and primary console settings.
-- **[Rockstar Games]:** [Grand Theft Auto 6 Official Hub](https://www.rockstarhq.com) – Publisher specifications regarding digital entitlements, file sizes, and platform requirements.
+- **[Rockstar Games]:** [Grand Theft Auto VI](https://www.rockstargames.com/VI) – The publisher's page for the game, its platforms and editions.
