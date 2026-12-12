@@ -23,7 +23,7 @@ console.log(`${today}: ${newToday} new post(s), ${sentToday} rewrite(s) already 
 if (room <= 0) process.exit(0);
 
 for (let i = 0; i < room && state.queue.length; i++) {
-  const slug = state.queue[0];
+  const slug = state.queue[dry ? i : 0];
   execFileSync(process.execPath, ["scripts/push-guides.mjs", slug, ...(dry ? ["--dry-run"] : [])], { stdio: "inherit" });
   if (dry) continue;
   state.queue.shift();
