@@ -65,5 +65,3 @@ Release dates change, sometimes in the last few weeks. We recheck the calendar r
 ## Official Sources and Verification
 
 - **Video Games Chronicle:** [Upcoming Video Game Release Dates Master Calendar](https://www.videogameschronicle.com/guide/upcoming-game-release-dates-schedule/)
-
-For related coverage, see our guide on [Video Game Releases in December 2026: Confirmed Dates](/guides/game-releases-december-2026/).

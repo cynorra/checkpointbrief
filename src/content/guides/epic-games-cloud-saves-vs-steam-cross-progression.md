@@ -139,5 +139,3 @@ For players interested in the broader history of the franchise, understanding ho
 ## Official Sources and Verification
 -   **[Epic Games Support]:** [Epic Games Store Cloud Save Support](https://www.epicgames.com/help) – Official documentation and troubleshooting for Epic Games Store cloud save features.
 -   **[PCGamingWiki]:** [PCGamingWiki Save Data Database](https://www.pcgamingwiki.com) – Community-maintained database providing detailed information on game save file locations, cloud save support, and compatibility across different PC storefronts.
-
-For related coverage, see our guide on [Play Epic Games on Steam Deck: Heroic Launcher Setup](/guides/how-to-install-epic-games-steam-deck-heroic-guide/).

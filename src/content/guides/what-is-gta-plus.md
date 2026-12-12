@@ -75,6 +75,4 @@ Turning off auto-renew keeps the benefits until the end of the paid or free peri
 - **Rockstar Games Support:** [Official GTA+ Membership Benefits and Terms](https://support.rockstargames.com/articles/21l14aEXmnyjFrnsqQ6eXG/gta-membership-benefits)
 - **Business Wire:** [Rockstar Pre-Order Announcement (Digital Pre-Order Free Month)](https://www.businesswire.com/news/home/20260624539426/en/Rockstar-Games-Announces-Pre-Orders-for-Grand-Theft-Auto-VI)
 
-For related coverage, see our guide on [How to Clear PS5 Storage for GTA 6 Without Losing Saves](/guides/how-to-free-up-ps5-storage-for-gta-6/).
-
 

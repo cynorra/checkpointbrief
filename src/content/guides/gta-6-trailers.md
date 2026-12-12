@@ -62,7 +62,3 @@ Possibly short spots and TV ads before launch, but the "launch trailer" label us
 
 - **Rockstar Games Official YouTube Channel:** [Verified 4K Trailer Broadcasts and Cinematic Reveals](https://www.youtube.com/@RockstarGames)
 - **Rockstar Games:** [Official Media Gallery and High-Resolution Key Art](https://www.rockstargames.com/VI)
-
-For related coverage, see our guide on [Every Grand Theft Auto Game in Order of Release (1997–2026)](/guides/gta-series-timeline/).
-
-For related coverage, see our guide on [GTA 6 Early Access: New Zealand Trick Fails, Global Unlock Explained](/guides/can-you-play-gta-6-early-new-zealand-trick/).

@@ -71,11 +71,3 @@ When Rockstar announces anything about PC, we'll update this guide and the [GTA 
 
 - **Take-Two Interactive Investor Relations:** [SEC Annual Reports and Historical Staggered Launch Disclosures](https://ir.take2games.com/)
 - **Rockstar Games NewsWire:** [Official Release Date Archives for GTA IV, GTA V, and RDR2 on PC](https://www.rockstargames.com/newswire)
-
-For related coverage, see our guide on [What Rockstar Still Hasn't Confirmed About GTA 6](/guides/gta-6-what-we-dont-know/).
-
-For related coverage, see our guide on [GTA 6 Launch Checklist: 10 Things to Do Before November 19](/guides/gta-6-launch-checklist/).
-
-For related coverage, see our guide on [Is GTA 6 on PS4 or Xbox One? No, and Here's Why](/guides/gta-6-ps4-xbox-one/).
-
-For related coverage, see our guide on [GTA 6 Age Rating: ESRB Mature 17+ Explained for Parents](/guides/gta-6-age-rating/).

@@ -18,6 +18,7 @@ import { loadEnv } from "vite";
 import { ZERO_CLICK_TOPIC_BANK } from "./lib/topic-bank.mjs";
 import { validateGuide } from "./lib/guide-quality.mjs";
 import { evidenceProblems, brokenSources, deadLinks } from "./lib/evidence-checks.mjs";
+import { styleProblems } from "./lib/style-checks.mjs";
 
 // Publishers a guide may link to. Anything else is treated as invented (the model made up rockstarfunds.com and similar).
 const TRUSTED_HOSTS = ["rockstargames.com", "playstation.com", "xbox.com", "microsoft.com", "nintendo.com", "nintendo.co.jp",
@@ -166,6 +167,7 @@ EDITORIAL QUALITY MANDATES:
 4. OPENING SNIPPET (AEO TEASER):
    - The very first paragraph MUST start with **bold text** summarizing the core bottom-line answer in 40-50 words.
    - Immediately follow it with why the decision/nuance requires reading the full comparison matrix below.
+4b. STYLE: Write like a careful human editor. Do not use stock AI vocabulary (delve, tapestry, seamless, iconic, groundbreaking, pivotal, "it's important to note", "in today's", "whether you're"). Do not open sentences with Additionally/Moreover/Furthermore. Headings are full phrases in title case, never bare lowercase search phrases. Never add "For related coverage, see our guide on" lines; put links inside real sentences. The meta description is one complete sentence about what the page covers and does not start with Master/Unlock/Discover.
 5. MANDATORY COMPARISON TABLE & HEADINGS:
    - You MUST structure the article using at least 4 distinct '## Section Heading' markdown headers (e.g. ## Standard vs Ultimate Edition Comparison, ## What Each Edition Includes, ## Who Should Buy the Standard Edition, ## The Verdict: Is the Upgrade Worth It?).
 6. STRICT ANTI-DUPLICATION & TEMPLATE DIVERSITY:
@@ -449,7 +451,7 @@ async function generateWithRetry(topic, targetDate, maxAttempts = MAX_ATTEMPTS_P
       const validation = validateGuide(fm, body, { existingArticles: existingGuidesSummary });
       // Evidence rules (shared with materialguides): LaTeX, commanding voice, unsourced durability or percentage claims,
       // slug/title mismatch and dead source links are hard errors, so the draft is regenerated with this feedback.
-      for (const e of [...evidenceProblems(fm, body, topic.slug, { brands: false, trustedHosts: TRUSTED_HOSTS }), ...(await brokenSources(body)), ...(await deadLinks(body))]) {
+      for (const e of [...evidenceProblems(fm, body, topic.slug, { brands: false, trustedHosts: TRUSTED_HOSTS }), ...(await brokenSources(body)), ...(await deadLinks(body)), ...styleProblems({ title: fm.title, description: fm.description, body }).map((e) => `style: ${e}`)]) {
         validation.errors.push(`Evidence: ${e}`);
         validation.valid = false;
       }

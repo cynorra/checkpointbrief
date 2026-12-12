@@ -75,11 +75,3 @@ Treat any Switch 2 date or release window you see as a rumor. We have not found 
 
 - **Rockstar Games:** [Official Platform Specification (PS5 and Xbox Series X|S Exclusive)](https://www.rockstargames.com/VI)
 - **Take-Two Interactive:** [SEC Form 10-K Filings Regarding Current-Gen Hardware Transition](https://ir.take2games.com/)
-
-For related coverage, see our guide on [What Rockstar Still Hasn't Confirmed About GTA 6](/guides/gta-6-what-we-dont-know/).
-
-For related coverage, see our guide on [GTA 6 Launch Checklist: 10 Things to Do Before November 19](/guides/gta-6-launch-checklist/).
-
-For related coverage, see our guide on [Every GTA 6 Trailer So Far, in Order, With Dates](/guides/gta-6-trailers/).
-
-For related coverage, see our guide on [GTA 6 Age Rating: ESRB Mature 17+ Explained for Parents](/guides/gta-6-age-rating/).

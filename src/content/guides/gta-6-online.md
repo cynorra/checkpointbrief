@@ -2,7 +2,7 @@
 title: "GTA 6 Online: Is There Multiplayer at Launch?"
 description: "Everything confirmed about GTA 6 multiplayer: launch day single-player exclusivity, GTA Online 2 rollout cadence, character transfer realities, and Cfx.re roleplay."
 published: 2026-11-03
-updated: 2026-11-06
+updated: 2026-12-12
 tool: gta6
 ---
 
@@ -44,10 +44,12 @@ Both GTA V and Red Dead Redemption 2 experienced widespread technical turbulence
 
 One of the most frequent questions from longtime GTA Online players is whether their current level, luxury vehicles, criminal businesses, or Shark Card bank balances will migrate to the new Leonida map.
 
-While Rockstar has not issued a formal policy statement, technical and economic realities make **a complete progression wipe virtually guaranteed**:
-1. **Economic Hyper-Inflation:** Over eleven years, GTA Online’s economy suffered severe inflation, with hypercars costing millions of in-game dollars and weaponized vehicles dominating free-roam lobbies. Migrating trillion-dollar player accounts into Leonida would instantly ruin the early progression loop and eliminate economic tension.
-2. **Engine Architecture Disparities:** GTA V was built around early RAGE architecture on PS3 and Xbox 360. GTA 6 runs on current-generation hardware with brand new physical vehicle handling, clothing physics, and weapon customization rigs that cannot seamlessly import 2013 legacy models.
-3. **Cosmetic Legacy Rewards:** Historical precedent suggests Rockstar may offer commemorative cosmetic unlocks, veteran t-shirts, or exclusive garage liveries to players who link their existing [Rockstar Social Club account](/guides/gta-6-pre-order-bonuses/), but cash and ranks will start fresh at Level 1.
+Rockstar has not announced whether GTA Online progress will carry over. Many players expect a fresh start, for three reasons:
+1. **The old economy.** After more than a decade of updates, GTA Online prices run into the millions of in-game dollars. Bringing those balances into a new game would skip its early progression.
+2. **A different technical base.** GTA V was built for PS3 and Xbox 360 and later ported forward. GTA 6 targets PS5 and Xbox Series X|S only, so vehicles and items from 2013 would likely need rebuilding rather than a direct import.
+3. **Precedent for cosmetic rewards.** Publishers often give returning players commemorative items instead of carrying over money. If Rockstar does anything similar, it would most likely run through a linked Rockstar Games account; see our [pre-order bonuses guide](/guides/gta-6-pre-order-bonuses/).
+
+Until Rockstar publishes a policy, treat any claim about carried-over cash, ranks or vehicles as unconfirmed.
 
 ## The Role of Cfx.re and Official FiveM Roleplay Integration
 

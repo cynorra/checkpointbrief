@@ -130,5 +130,3 @@ While it is technically possible to install the official Epic Games Launcher dir
 ## Official Sources and Verification
 - **[Heroic Games Launcher]:** [Heroic Games Launcher Official Documentation](https://heroicgameslauncher.com) – Provides installation instructions, troubleshooting, and feature overviews for the launcher.
 - **[Valve Steam Deck]:** [Steam Deck Proton Documentation](https://store.steampowered.com/steamdeck) – Details Valve's Proton compatibility layer and its role in running Windows games on Steam Deck.
-
-For related coverage, see our guide on [Epic Games Cloud Saves vs Steam: Cross-Progression Explained](/guides/epic-games-cloud-saves-vs-steam-cross-progression/).

@@ -2,11 +2,11 @@
 title: "Vice City Then and Now: From the 1980s to GTA 6"
 description: "How Vice City evolved from its 1986 neon roots in 2002 to GTA 6's modern Leonida metropolis: map scale, hardware leaps, culture, and architecture compared."
 published: 2026-11-05
-updated: 2026-11-06
+updated: 2026-12-12
 tool: gta6
 ---
 
-**GTA 6 returns to Vice City for the first time in a mainline entry since 2002, transitioning the iconic fictional Miami setting from a 1980s period piece into a contemporary satirical metropolis.** While the original *Grand Theft Auto: Vice City* captured the pastel neon, synth-pop, and drug-trade cinema of 1986, Grand Theft Auto VI reimagines the city within a vast, modern state—Leonida—reflecting twenty-four years of hardware evolution, expanded biomes, and social media culture.
+**GTA 6 returns to Vice City for the first time in a mainline entry since 2002, moving the fictional Miami-inspired setting from a 1980s period piece into a contemporary satirical metropolis.** While the original *Grand Theft Auto: Vice City* captured the pastel neon, synth-pop, and drug-trade cinema of 1986, Grand Theft Auto VI reimagines the city within a vast, modern state—Leonida—reflecting twenty-four years of hardware evolution, expanded biomes, and social media culture.
 
 ## The Evolution of Vice City Across Three Decades
 
@@ -26,7 +26,7 @@ While Vice City debuted in the top-down 1997 original as one of three selectable
 
 ## 2002 vs 2026: Setting, Culture, and Tone
 
-The 2002 classic was unapologetically defined by 1980s pop culture: *Miami Vice*, *Scarface*, pastel suits, roller-skaters on Ocean Drive, and one of the most celebrated licensed soundtracks in gaming history across radio stations like Flash FM and Wave 103. Tommy Vercetti’s journey was a classic mafia climb from street-level enforcer to drug kingpin.
+The 2002 classic was unapologetically defined by 1980s pop culture: *Miami Vice*, *Scarface*, pastel suits, roller-skaters on Ocean Drive, and one of the most celebrated licensed soundtracks in gaming history across radio stations like Flash FM and Wave 103. Tommy Vercetti's story was a classic mafia climb from street-level enforcer to drug kingpin.
 
 By contrast, Grand Theft Auto VI grounds Vice City in the present day. As showcased in [Rockstar's official reveal trailer](https://www.youtube.com/watch?v=QdBZY2fkU-0), the cultural lens shifts toward contemporary Florida satire: viral livestreaming culture, social media accounts, influencer lifestyle excess, mud-bogging subcultures, and hyper-commercialized luxury condo developments. The protagonists, [Jason and Lucia](/guides/gta-6-jason-and-lucia/), reflect a modern Bonnie-and-Clyde dynamic navigating high-stakes robberies rather than a retro cartel syndicate.
 
@@ -56,7 +56,7 @@ The leap from the PlayStation 2's 294 MHz Emotion Engine CPU and 32 MB of system
 
 In 2002, driving down Ocean Drive at high speed frequently resulted in "texture pop-in" where palm trees and luxury sports cars materialized meters in front of the vehicle. Fog effects and draw-distance limits were technical masks used to hide rendering bottlenecks. 
 
-In GTA 6, high-speed NVMe SSD streaming (exceeding 5,500 MB/s raw bandwidth) allows draw distances that extend across the entire horizon, rendering distant skyscraper reflections and ocean waves seamlessly. Ray-traced reflections replace static environment maps on neon-lit streets, transforming nighttime rainstorms into complex optical simulations. For hardware comparisons across platforms, consult our analysis of [PS5 vs Xbox Series X performance](/guides/gta-6-ps5-vs-xbox/).
+Current consoles stream city data from an NVMe SSD instead of a DVD (the PS5's internal drive is rated at 5.5 GB/s raw), which is why modern open worlds can show far more of the skyline before detail loads in. Rockstar's trailers show dense reflections on wet streets at night; how far the finished game's draw distance reaches on each console is something to check in launch tests rather than assume. For hardware comparisons across platforms, consult our analysis of [PS5 vs Xbox Series X performance](/guides/gta-6-ps5-vs-xbox/).
 
 ## Retro Callbacks: How the 1980s Survive in GTA 6
 

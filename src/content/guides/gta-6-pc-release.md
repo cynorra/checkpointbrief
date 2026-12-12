@@ -91,5 +91,3 @@ Rockstar usually announces PC versions with a specific date months ahead. When t
 
 - **Take-Two Interactive Investor Relations:** [Quarterly Earnings Call Statements Regarding PC Platform Strategy](https://ir.take2games.com/)
 - **Rockstar Games NewsWire:** [Historical Console-to-PC Port Announcements](https://www.rockstargames.com/newswire)
-
-For related coverage, see our guide on [Every GTA 6 Trailer So Far, in Order, With Dates](/guides/gta-6-trailers/).

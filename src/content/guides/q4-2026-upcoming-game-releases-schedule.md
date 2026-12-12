@@ -104,7 +104,3 @@ Ensuring immediate access to GTA 6 or any other large Q4 title requires proactiv
 - **[PlayStation Support]:** PS5 Automatic Downloads and Updates – Details steps for enabling auto-downloads and rest mode features.
 - **[Xbox Support]:** [Xbox Console Power Modes and Updates](https://support.xbox.com/help/hardware-network/power/learn-about-power-modes) – Explains Instant-On mode and automatic updates.
 - **[Take-Two Interactive SEC Filings]:** [Investor Relations](https://ir.take2games.com/) – Provides official financial and release date confirmations for GTA 6.
-
-For related coverage, see our guide on [Video Game Releases in December 2026: Confirmed Dates](/guides/game-releases-december-2026/).
-
-For related coverage, see our guide on [Video Game Releases in November 2026: Confirmed Dates](/guides/game-releases-november-2026/).
