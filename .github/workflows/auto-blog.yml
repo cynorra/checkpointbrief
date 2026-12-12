@@ -59,7 +59,7 @@ jobs:
           fi
 
       # Corrected guides reach the live site one a day (never in bulk). Runs even if generation failed.
-      - name: Release one queued rewrite
+      - name: Release queued rewrites (daily limit 2, new posts included)
         if: always()
         run: |
           node scripts/push-rewrites.mjs
