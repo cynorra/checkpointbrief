@@ -419,11 +419,16 @@ async function generateWithRetry(topic, targetDate, maxAttempts = MAX_ATTEMPTS_P
       }
       // Auto-trim description if model returned slightly above 165 chars
       if (fm.description && fm.description.length > 165) {
-        fm.description = fm.description.slice(0, 160).replace(/\s+\S*$/, "") + ".";
+        // Never end on a dangling "for." / "and.": drop trailing function words and commas before the full stop.
+        let d = fm.description.slice(0, 160).replace(/\s+\S*$/, "");
+        while (/(?:[,;:\-–]|\s(?:a|an|the|and|or|for|to|of|in|on|with|by|from|its|their|your|how|what|when|which))$/i.test(d)) d = d.replace(/[,;:\-–]$|\s+\S+$/, "");
+        fm.description = d + ".";
       }
       // Auto-trim title if model returned slightly above 80 chars
       if (fm.title && fm.title.length > 80) {
-        fm.title = fm.title.slice(0, 77).replace(/\s+\S*$/, "");
+        let t = fm.title.slice(0, 77).replace(/\s+\S*$/, "");
+        while (/(?:[,;:\-–&]|\s(?:a|an|the|and|or|for|to|of|in|on|with|by|vs\.?))$/i.test(t)) t = t.replace(/[,;:\-–&]$|\s+\S+$/, "");
+        fm.title = t;
       }
       // Write trimmed values back: the saved file and Supabase use the content, not `fm`
       let finalContent = cleaned;

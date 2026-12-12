@@ -1,6 +1,6 @@
 ---
 title: "PS5 Pre-Load Explained: 7-Day Early Downloads, Auto-Install, and Storage"
-description: "Understand PS5 pre-load mechanics, including 7-day early downloads, automatic installation in Rest Mode, storage pre-allocation, and license decryption for."
+description: "What pre-loading means on PS5: early downloads before launch, auto-install in Rest Mode, how much storage to free, and when the game unlocks."
 published: 2026-11-11
 tool: general
 ---

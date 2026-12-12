@@ -1,6 +1,6 @@
 ---
 title: "Epic Games Cloud Saves vs Steam: Cross-Progression Explained"
-description: "Understand the critical differences between Epic Games Store and Steam cloud saves, how cross-progression actually works, and manual save file management to."
+description: "How Epic Games Store and Steam cloud saves differ, when cross-progression actually carries over, and how to back up save files by hand."
 published: 2026-11-17
 tool: deals
 updated: 2026-11-18

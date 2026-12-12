@@ -1,6 +1,6 @@
 ---
 title: "Best PS5 M.2 SSDs 2026: Speed, Heatsinks, and Value"
-description: "Compare top M.2 NVMe SSDs for PS5 in 2026, benchmarking read speeds against Sony's 5,500 MB/s requirement and evaluating integrated heatsink clearance for."
+description: "Which M.2 NVMe SSDs suit a PS5 in 2026: Sony's 5,500 MB/s read-speed requirement, heatsink height limits, and what to check before you buy."
 published: 2026-11-14
 tool: general
 ---
