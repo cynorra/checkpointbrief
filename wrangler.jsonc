@@ -1,0 +1,11 @@
+// Static site: Workers Builds serves the Astro output in dist/ as assets.
+// Keeping this file stops `wrangler deploy` from auto-configuring the Astro
+// Cloudflare adapter, which broke deploys from 2026-12-11.
+{
+  "name": "checkpointbrief",
+  "compatibility_date": "2026-10-24",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page"
+  }
+}
