@@ -2,11 +2,11 @@
 title: "GTA 6 Pre-Load: Date, How It Works on PS5 and Xbox"
 description: "GTA 6 pre-load is live: it opened November 10, 2026. Download size (up to 212 GB), how to start it on PS5 and Xbox, physical copies, and fixes."
 published: 2026-10-19
-updated: 2026-11-11
+updated: 2026-12-12
 tool: gta6
 ---
 
-**GTA 6 pre-loading is open: it began on November 10, 2026, for digital pre-orders on PS5 and Xbox Series X|S.** On PS5 it started at midnight local time in each time zone; on Xbox Series X|S it started worldwide at 12 a.m. GMT. Both are in [Rockstar Support's pre-load FAQ](https://support.rockstargames.com/articles/7nPqOA2uCbpEQHXx7KVrYd/grand-theft-auto-vi-pre-load-faq). Pre-loading lets you download the game in advance so it's installed and waiting, and you can start playing as soon as it unlocks at midnight local time on November 19.
+**GTA 6 is out, so the pre-load window is over: it opened on November 10, 2026, for digital pre-orders on PS5 and Xbox Series X|S, and closed when the game unlocked on November 19.** If you buy it now, it downloads like any other game, and the free-space advice below (up to 212 GB) still applies. The rest of this page records how pre-loading worked. On PS5 it started at midnight local time in each time zone; on Xbox Series X|S it started worldwide at 12 a.m. GMT. Both are in [Rockstar Support's pre-load FAQ](https://support.rockstargames.com/articles/7nPqOA2uCbpEQHXx7KVrYd/grand-theft-auto-vi-pre-load-faq). Pre-loading lets you download the game in advance so it's installed and waiting, and you can start playing as soon as it unlocks at midnight local time on November 19.
 
 Earlier coverage, including an earlier version of this guide, gave November 12 as the pre-load date. Rockstar's support article, updated November 3, puts digital pre-load at November 10. November 12 is now the date physical copies reach retailers.
 
@@ -19,7 +19,7 @@ Earlier coverage, including an earlier version of this guide, gave November 12 a
 <tr><td>Digital pre-order, PlayStation Store</td><td>Yes, since November 10 (midnight local time)</td></tr>
 <tr><td>Digital pre-order, Microsoft Store</td><td>Yes, since November 10 (12 a.m. GMT)</td></tr>
 <tr><td>Physical copy (code in the box)</td><td>Yes, once you redeem the code. Boxes reach retailers from November 12, and Rockstar says codes work as soon as you receive them</td></tr>
-<tr><td>Not bought yet</td><td>Buy digitally any time before launch, then download</td></tr>
+<tr><td>Not bought yet</td><td>Since November 19, buy and download it like any released game</td></tr>
 </tbody>
 </table>
 </div>

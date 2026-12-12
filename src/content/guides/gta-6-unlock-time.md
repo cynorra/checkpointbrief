@@ -2,11 +2,11 @@
 title: "GTA 6 Release Time: Unlock Time in Every Time Zone"
 description: "Rockstar says GTA 6 unlocks at midnight local time on November 19, 2026, in all regions. Unlock time for every major time zone, plus locked-game fixes."
 published: 2026-10-28
-updated: 2026-11-11
+updated: 2026-12-12
 tool: gta6
 ---
 
-**GTA 6 unlocks at midnight local time on November 19, 2026, in every region, on both PS5 and Xbox Series X|S.** That comes straight from [Rockstar Support](https://support.rockstargames.com/articles/29jV3Cv2cCgvwM1XgtMO5o/grand-theft-auto-vi-regional-pre-load-and-release-times-on-playstation-5-and-xbox-series-x-or-s) (article last updated November 3, 2026): "Grand Theft Auto VI will release midnight local time on November 19, 2026, in all regions for both PlayStation 5 and XBOX Series X|S."
+**GTA 6 unlocked at midnight local time on November 19, 2026, in every region, on both PS5 and Xbox Series X|S.** It has been playable everywhere since then; this page records how the rollout worked. That comes straight from [Rockstar Support](https://support.rockstargames.com/articles/29jV3Cv2cCgvwM1XgtMO5o/grand-theft-auto-vi-regional-pre-load-and-release-times-on-playstation-5-and-xbox-series-x-or-s) (article last updated November 3, 2026): "Grand Theft Auto VI will release midnight local time on November 19, 2026, in all regions for both PlayStation 5 and XBOX Series X|S."
 
 In plain terms, the game does not unlock everywhere at the same instant. It rolls around the world, one time zone after another, as each place reaches 12:00 a.m. on November 19. New Zealand goes first. Hawaii goes last, about 23 hours later.
 

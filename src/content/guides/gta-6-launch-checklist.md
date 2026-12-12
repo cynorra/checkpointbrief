@@ -2,11 +2,11 @@
 title: "GTA 6 Launch Checklist: 10 Things to Do Before November 19"
 description: "A comprehensive checklist for GTA 6 launch week: storage buffers, pre-load setup, 2FA account security, physical code redemption, and HDR TV calibration."
 published: 2026-11-09
-updated: 2026-11-06
+updated: 2026-12-12
 tool: gta6
 ---
 
-**GTA 6 unlocks at midnight local time on November 19, 2026, and digital pre-loading has been open since November 10.** Most launch-day delays—stalled downloads, insufficient SSD space, forgotten account credentials, or day-one patch queues—can be completely avoided with proactive preparation. Work through this ten-step technical checklist during launch week to ensure your console is ready to boot the moment the servers unlock.
+**GTA 6 has been out since November 19, 2026, so the pre-load and pre-order payment steps below are history. The storage, account, patch and settings steps still apply if you are installing it now.** The checklist was written for launch week and is kept as it was, with that in mind. Most launch-day delays—stalled downloads, insufficient SSD space, forgotten account credentials, or day-one patch queues—can be completely avoided with proactive preparation. Work through this ten-step technical checklist during launch week to ensure your console is ready to boot the moment the servers unlock.
 
 ## Launch Week Milestone Schedule
 

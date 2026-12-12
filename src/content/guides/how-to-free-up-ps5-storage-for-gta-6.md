@@ -2,9 +2,10 @@
 title: "How to Clear PS5 Storage for GTA 6 Without Losing Saves"
 description: "Free up PS5 space before the GTA 6 pre-load: move PS4 games to USB, clear captures and back up saves. Rockstar says the pre-load needs up to 212 GB."
 published: 2026-11-13
+updated: 2026-12-12
 tool: general
 ---
-**To make room for Grand Theft Auto 6 on a PS5, move PS4 games to a USB extended-storage drive, delete or copy large video captures, and confirm your saves are backed up to the cloud.** Rockstar says the pre-load needs up to 212 GB (see our [GTA 6 file size guide](/guides/gta-6-file-size/)), so aim for more free space than you think you need. Pre-loading has been open since November 10, 2026.
+**To make room for Grand Theft Auto 6 on a PS5, move PS4 games to a USB extended-storage drive, delete or copy large video captures, and confirm your saves are backed up to the cloud.** Rockstar says the pre-load needs up to 212 GB (see our [GTA 6 file size guide](/guides/gta-6-file-size/)), so aim for more free space than you think you need. The game has been out since November 19, 2026, so the space is now for a regular download rather than a pre-load.
 
 ## Assessing Current PS5 Storage & Identifying Data Targets
 

@@ -1,29 +1,28 @@
 ---
 title: "What Rockstar Still Hasn't Confirmed About GTA 6"
-description: "The open questions about GTA 6 nine days before launch: file size, unlock time, frame rate, PC, online and map size, and what's confirmed instead for each one."
+description: "What was still unconfirmed about GTA 6 before its November 19 launch, what has been answered since, and what Rockstar still hasn't said."
 published: 2026-11-10
-updated: 2026-10-29
+updated: 2026-12-12
 tool: gta6
 ---
 
-**Nine days before launch, Rockstar has confirmed GTA 6's date, price, platforms, editions, pre-load and setting, but several things players care about are still officially unknown: the file size, the exact unlock time, frame rates, a PC version, online multiplayer and map size.** Here's each open question with what is known, so you can tell confirmed facts from guesswork.
+**GTA 6 has been out since November 19, 2026, and launch answered most of the questions this page tracked: the unlock time, the frame rate and the size of the download.** Three big ones are still open as of December 12: a PC version, an online mode and an official map size. This page was first written nine days before launch; the table shows what was unknown then and what is known now.
 
-## The open questions
+## Then and now
 
 <div class="table-wrap">
 <table>
-<thead><tr><th>Question</th><th>Official answer so far</th><th>Best available information</th></tr></thead>
+<thead><tr><th>Question</th><th>Before launch</th><th>Now (December 12, 2026)</th></tr></thead>
 <tbody>
-<tr><td>File size</td><td>Pre-load needs up to 212 GB (Rockstar)</td><td>The final size can differ by device. See the <a href="/guides/gta-6-file-size/">file size guide</a></td></tr>
-<tr><td>Unlock time</td><td>Date only (Nov 19)</td><td>Store data suggests midnight Eastern for the US; see <a href="/guides/gta-6-unlock-time/">unlock time</a></td></tr>
-<tr><td>Frame rate</td><td>Not announced</td><td>A podcast rumor mentions a 30 fps quality mode and a 60 fps performance mode; nothing official</td></tr>
-<tr><td>PS5 Pro improvements</td><td>"PS5 Pro Enhanced" label, no details</td><td>See <a href="/guides/gta-6-ps5-vs-xbox/">PS5 vs Xbox</a></td></tr>
-<tr><td>PC version</td><td>Not announced</td><td>Past Rockstar PC ports took 8–19 months; see <a href="/guides/gta-6-pc-release/">GTA 6 on PC</a></td></tr>
-<tr><td>Online mode</td><td>Not announced; sold as single-player</td><td>A 2027 launch is reported, not confirmed; see <a href="/guides/gta-6-online/">GTA 6 Online</a></td></tr>
-<tr><td>Map size</td><td>No official map</td><td>Described as about three times RDR2's playable area; see <a href="/guides/gta-6-map-leonida/">the map guide</a></td></tr>
-<tr><td>Game length</td><td>Not published</td><td>An "about 80 hours" figure circulates, traced to one developer's run reported by the New York Times; treat it as unverified</td></tr>
-<tr><td>Weapon limits and systems</td><td>Not detailed</td><td>Insider claims only</td></tr>
-<tr><td>Disc version</td><td>Not announced</td><td>Physical copies are a code in a box</td></tr>
+<tr><td>Unlock time</td><td>Date only</td><td><strong>Answered.</strong> Midnight local time in each region, per <a href="https://support.rockstargames.com/articles/29jV3Cv2cCgvwM1XgtMO5o/grand-theft-auto-vi-regional-pre-load-and-release-times-on-playstation-5-and-xbox-series-x-or-s">Rockstar Support</a>. See <a href="/guides/gta-6-unlock-time/">unlock time</a></td></tr>
+<tr><td>Frame rate</td><td>Not announced; a 30/60 fps rumor circulated</td><td><strong>Answered.</strong> 30 fps on every console, PS5 Pro included, with no 60 or 40 fps mode, per Rockstar (<a href="https://engadget.com/2321134/rockstar-just-settled-a-major-question-about-gta-6s-controversial-fps-decision">Engadget</a>)</td></tr>
+<tr><td>PS5 Pro improvements</td><td>"PS5 Pro Enhanced" label only</td><td><strong>Answered.</strong> Sharper PSSR-upscaled image and steadier 30 fps, not a higher frame rate. See <a href="/guides/ps5-pro-pssr-gta-6-ai-upscaling-explained/">GTA 6 on PS5 Pro</a></td></tr>
+<tr><td>File size</td><td>Pre-load needs up to 212 GB (Rockstar)</td><td>Still Rockstar's figure; size varies by console and patch. See the <a href="/guides/gta-6-file-size/">file size guide</a></td></tr>
+<tr><td>Disc version</td><td>Not announced</td><td><strong>Answered.</strong> Boxed copies hold a download code, no disc</td></tr>
+<tr><td>PC version</td><td>Not announced</td><td><strong>Still open.</strong> No date or announcement. See <a href="/guides/gta-6-pc-release/">GTA 6 on PC</a></td></tr>
+<tr><td>Online mode</td><td>Not announced</td><td><strong>Still open.</strong> GTA 6 launched single-player only; reports point to 2027, unconfirmed. See <a href="/guides/gta-6-online/">GTA 6 Online</a></td></tr>
+<tr><td>Map size</td><td>No official figure</td><td><strong>Still open</strong> officially. See <a href="/guides/gta-6-map-leonida/">the map guide</a></td></tr>
+<tr><td>Game length</td><td>Not published</td><td>Still no figure from Rockstar</td></tr>
 </tbody>
 </table>
 </div>
@@ -39,9 +38,8 @@ Many "facts" about GTA 6 come from a chain of reports: a developer says somethin
 - **Leaked builds and downloads.** Never download a supposed GTA 6 file. They are scams or malware.
 - **"Insider" weapon and mission details.** Without a source we can link to, these stay out.
 
-## What changes this list on launch day
-
-Most of these questions will have answers within hours of the unlock. File size and the unlock time should appear in the store listings, frame rates and modes in the settings menu, and the online plans in whatever Rockstar chooses to say. Some, such as a PC version, may stay unanswered for months. We'll update the guides linked above as each one moves, and the [GTA 6 hub](/gta-6/) tracks the confirmed items.
+## What launch did and didn't settle
+Launch settled everything a console could show: the unlock time, the settings menu and the size of the download. It did not settle anything Rockstar has to announce. A PC version and an online mode will come from Rockstar or Take-Two, most likely in an announcement or an earnings call, and we will update this page when they do.
 
 ## What is confirmed
 
@@ -49,14 +47,14 @@ For contrast, these are firm, from Rockstar's own announcements ([official page]
 
 - Release on **November 19, 2026**, on PS5 and Xbox Series X|S.
 - **$79.99** Standard and **$99.99** Ultimate.
-- Digital pre-load on **November 10** (open now), physical copies in stores on **November 12**.
+- Digital pre-load opened on **November 10**, and physical copies reached stores on **November 12**.
 - Vintage Vice City Pack for purchases before November 20; a free GTA+ month for digital pre-orders.
 - Set in **Leonida**, with **Vice City**, starring **Jason Duval and Lucia Caminos**.
 - Rated **M for Mature 17+** by the ESRB.
 
-## How to read GTA 6 news in launch week
+## How to read GTA 6 news
 
-The closer a release gets, the more confident-sounding claims appear. A quick test:
+Confident-sounding claims didn't stop at launch; PC and online rumors are the new ones. A quick test:
 
 1. **Who said it?** Rockstar, Take-Two, Sony or Microsoft can confirm. An "insider" can't.
 2. **Is there a link?** A real announcement has a source: a press release, a store listing or an official post.

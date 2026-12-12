@@ -1,12 +1,12 @@
 ---
 title: "GTA 6 Pre-Order Bonuses: Vintage Vice City Pack and GTA+ Month"
-description: "Pre-ordering GTA 6 gets you the Vintage Vice City Pack and, for digital orders, a free month of GTA+. What's in each, the deadline and whether it's worth it."
+description: "GTA 6's two pre-order bonuses, the Vintage Vice City Pack and a free GTA+ month: who got them, what was in them, and why new copies come without them."
 published: 2026-10-18
-updated: 2026-11-18
+updated: 2026-12-12
 tool: gta6
 ---
 
-**There are two GTA 6 pre-order bonuses: the Vintage Vice City Pack, for any pre-order or purchase made before November 20, 2026, and one free month of GTA+, for digital pre-orders only.** Both come from [Rockstar's pre-order announcement](https://www.businesswire.com/news/home/20260624539426/en/Rockstar-Games-Announces-Pre-Orders-for-Grand-Theft-Auto-VI). Neither gives early access to the game.
+**Both GTA 6 pre-order bonuses have closed: the Vintage Vice City Pack came with any pre-order or purchase made before November 20, 2026, and one free month of GTA+ came with digital pre-orders only.** A copy bought now comes without either, as far as Rockstar's announced terms go. Both come from [Rockstar's pre-order announcement](https://www.businesswire.com/news/home/20260624539426/en/Rockstar-Games-Announces-Pre-Orders-for-Grand-Theft-Auto-VI). Neither gives early access to the game.
 
 ## The Vintage Vice City Pack
 
@@ -20,7 +20,7 @@ Coverage counts the pack as seven items in total. The pack is the same on Standa
 
 ([contents via PC Gamer](https://pcgamer.com/games/grand-theft-auto/gta-6-pre-order-editions-standard-ultimate/))
 
-**Who gets it:** anyone who pre-orders, or buys the game before November 20, 2026, on either edition, digital or physical. In other words, you don't strictly need to pre-order. Buying in launch week still counts.
+**Who gets it:** anyone who pre-orders, or buys the game before November 20, 2026, on either edition, digital or physical. In other words, you don't strictly need to pre-order. Buying on launch day, November 19, still counted.
 
 ## The free month of GTA+
 
@@ -68,7 +68,7 @@ The physical copy has no disc: the box holds a download code, so you still downl
 
 The bonuses alone aren't a reason to pre-order. The pack is small, and Rockstar often sells or re-releases launch bonuses later. The real advantage of a digital pre-order is **pre-loading**: since November 10, you can download the whole game so it's ready to play the moment it unlocks, instead of waiting on a very large download on launch day.
 
-If you're certain you'll buy GTA 6 at launch, a digital pre-order gets you both bonuses and the pre-load. If you're not sure yet, there's no rush; the pack is still yours if you buy in launch week.
+If you're certain you'll buy GTA 6 at launch, a digital pre-order gets you both bonuses and the pre-load. That window closed at the end of November 19.
 
 ## Can you cancel a pre-order?
 

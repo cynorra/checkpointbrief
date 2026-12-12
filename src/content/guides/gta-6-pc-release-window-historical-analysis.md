@@ -27,7 +27,7 @@ Release dates are as listed on each game's page ([GTA IV](https://en.wikipedia.o
 
 ## What each gap implies for GTA 6
 
-GTA 6 launches on consoles on November 19, 2026. Adding each gap to that date:
+GTA 6 launched on consoles on November 19, 2026. Adding each gap to that date:
 
 <div class="table-wrap">
 <table>

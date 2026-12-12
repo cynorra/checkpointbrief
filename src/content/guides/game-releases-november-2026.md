@@ -2,11 +2,11 @@
 title: "Video Game Releases in November 2026: Confirmed Dates"
 description: "Confirmed November 2026 game release dates by platform, led by GTA 6 on November 19. Switch 2 versions, ports and what's worth watching, with sources."
 published: 2026-10-18
-updated: 2026-11-18
+updated: 2026-12-12
 tool: releases
 ---
 
-**November 2026 is dominated by one date: Grand Theft Auto VI on November 19, for PS5 and Xbox Series X|S.** Around it, most other publishers have kept clear, so the rest of the month is mostly Nintendo Switch 2 releases and ports of games that already exist on other systems. Below are the games with a confirmed day in November that we've been able to check, compiled from the [VGC release schedule](https://www.videogameschronicle.com/guide/upcoming-game-release-dates-schedule/) and publisher announcements, first checked October 18, 2026. The Godzilla date was added and re-checked October 29.
+**November 2026 was dominated by one date: Grand Theft Auto VI on November 19, for PS5 and Xbox Series X|S.** Around it, most other publishers kept clear, so the rest of the month was mostly Nintendo Switch 2 releases and ports of games that already exist on other systems. Below are the games with a confirmed day in November that we've been able to check, compiled from the [VGC release schedule](https://www.videogameschronicle.com/guide/upcoming-game-release-dates-schedule/) and publisher announcements, first checked October 18, 2026. The Godzilla date was added and re-checked October 29.
 
 For a filterable version that updates as dates change, see the [release date calendar](/release-dates/).
 
