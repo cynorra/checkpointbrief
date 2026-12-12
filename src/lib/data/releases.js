@@ -4,7 +4,7 @@
 // entries here; past dates drop off the calendar automatically.
 // Auto-maintained by scripts/update-releases.mjs via Twitch IGDB API.
 
-export const CHECKED = "2026-12-11";
+export const CHECKED = "2026-12-12";
 
 const P = { PC: "PC", PS5: "PS5", XS: "Xbox Series X|S", NS: "Switch", NS2: "Switch 2" };
 
@@ -115,30 +115,6 @@ export const RELEASES = [
     "title": "Path of Exile 2",
     "platforms": ["PC", "PS5", "Xbox Series X|S" ],
     "note": "Full release"
-  },
-  {
-    "date": "2026-12-12",
-    "title": "Dune Mechanic: Survive the Steampunk Era",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-12",
-    "title": "Mad Scientist Simulator – Society of World Destruction",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-12",
-    "title": "Project Sena",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-12",
-    "title": "Sweetheart, We're Infested",
-    "platforms": ["PC" ],
-    "big": false
   },
   {
     "date": "2026-12-13",
@@ -257,6 +233,12 @@ export const RELEASES = [
   {
     "date": "2026-12-14",
     "title": "Grand Opening: The Apothecary",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Homicidy",
     "platforms": ["PC" ],
     "big": false
   },
@@ -616,6 +598,12 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-16",
+    "title": "Dancin' Divas",
+    "platforms": ["Xbox Series X|S" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-16",
     "title": "Demon With a Candy Crisis",
     "platforms": ["PC" ],
     "big": false
@@ -623,7 +611,7 @@ export const RELEASES = [
   {
     "date": "2026-12-16",
     "title": "Haul Yeah!",
-    "platforms": ["PS5" ],
+    "platforms": ["PS5", "Xbox Series X|S", "PC" ],
     "big": false
   },
   {
