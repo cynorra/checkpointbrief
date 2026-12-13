@@ -4,7 +4,7 @@
 // entries here; past dates drop off the calendar automatically.
 // Auto-maintained by scripts/update-releases.mjs via Twitch IGDB API.
 
-export const CHECKED = "2026-12-12";
+export const CHECKED = "2026-12-13";
 
 const P = { PC: "PC", PS5: "PS5", XS: "Xbox Series X|S", NS: "Switch", NS2: "Switch 2" };
 
@@ -115,30 +115,6 @@ export const RELEASES = [
     "title": "Path of Exile 2",
     "platforms": ["PC", "PS5", "Xbox Series X|S" ],
     "note": "Full release"
-  },
-  {
-    "date": "2026-12-13",
-    "title": "Fall off Reach",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-13",
-    "title": "Mystic Cleaver",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-13",
-    "title": "The Hardest Game Ever",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-13",
-    "title": "Tidy Slot Cars",
-    "platforms": ["PC" ],
-    "big": false
   },
   {
     "date": "2026-12-14",
@@ -442,6 +418,12 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-15",
+    "title": "Halo: Campaign Evolved - Firefight Update",
+    "platforms": ["PC", "PS5", "Xbox Series X|S" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-15",
     "title": "Island Miner",
     "platforms": ["PC" ],
     "big": false
@@ -623,6 +605,12 @@ export const RELEASES = [
   {
     "date": "2026-12-16",
     "title": "Hunter From Hell",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Last Rites",
     "platforms": ["PC" ],
     "big": false
   },
