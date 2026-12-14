@@ -148,6 +148,12 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-15",
+    "title": "Dakota Keys and the Secret of the Ancients",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-15",
     "title": "Defilade",
     "platforms": ["PC" ],
     "big": false
@@ -522,12 +528,6 @@ export const RELEASES = [
     "date": "2026-12-17",
     "title": "Hexceed: Sirius",
     "platforms": ["Switch" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-17",
-    "title": "Islandry",
-    "platforms": ["PC" ],
     "big": false
   },
   {
