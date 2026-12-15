@@ -256,6 +256,12 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-16",
+    "title": "Streets Ahead: City Builder",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-16",
     "title": "What Do You See, Nell?",
     "platforms": ["PC" ],
     "big": false
@@ -490,6 +496,12 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-17",
+    "title": "Sort The Mart",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-17",
     "title": "Starwake",
     "platforms": ["PC" ],
     "big": false
@@ -532,12 +544,6 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-18",
-    "title": "Blood Rails",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-18",
     "title": "Bloom & Dine",
     "platforms": ["PC" ],
     "big": false
@@ -569,12 +575,6 @@ export const RELEASES = [
   {
     "date": "2026-12-18",
     "title": "Galaxy Unwritten",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-18",
-    "title": "Mars Gardener",
     "platforms": ["PC" ],
     "big": false
   },
