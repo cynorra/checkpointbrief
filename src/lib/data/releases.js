@@ -4,7 +4,7 @@
 // entries here; past dates drop off the calendar automatically.
 // Auto-maintained by scripts/update-releases.mjs via Twitch IGDB API.
 
-export const CHECKED = "2026-12-15";
+export const CHECKED = "2026-12-16";
 
 const P = { PC: "PC", PS5: "PS5", XS: "Xbox Series X|S", NS: "Switch", NS2: "Switch 2" };
 
@@ -117,156 +117,6 @@ export const RELEASES = [
     "note": "Full release"
   },
   {
-    "date": "2026-12-16",
-    "title": "50 Trillion Grains of Sand",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-16",
-    "title": "Dancin' Divas",
-    "platforms": ["Xbox Series X|S" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-16",
-    "title": "Demon With a Candy Crisis",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-16",
-    "title": "Did You See That?",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-16",
-    "title": "Dismal Night",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-16",
-    "title": "Fakutori",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-16",
-    "title": "Fear Not: Christmas Night",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-16",
-    "title": "Genshin Impact: The World She Loves",
-    "platforms": ["PC", "PS5", "Xbox Series X|S" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-16",
-    "title": "Gloosh!",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-16",
-    "title": "Hardpack Rally",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-16",
-    "title": "Haul Yeah!",
-    "platforms": ["PS5", "Xbox Series X|S", "PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-16",
-    "title": "Hexwell",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-16",
-    "title": "Homeless 1999",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-16",
-    "title": "Hoodies Squad: Alcoholypse",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-16",
-    "title": "Hunter From Hell",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-16",
-    "title": "Last Rites",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-16",
-    "title": "Neverwake",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-16",
-    "title": "Night at the Mall",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-16",
-    "title": "Oink & Coin",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-16",
-    "title": "Punching a Dirty Wizard",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-16",
-    "title": "Recycle Rivals",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-16",
-    "title": "Roll in Paradise",
-    "platforms": ["PC", "Xbox Series X|S" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-16",
-    "title": "Smile Thief",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-16",
-    "title": "Streets Ahead: City Builder",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-16",
-    "title": "What Do You See, Nell?",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
     "date": "2026-12-17",
     "title": "Adventure Reznara",
     "platforms": ["PC" ],
@@ -360,6 +210,12 @@ export const RELEASES = [
     "date": "2026-12-17",
     "title": "Ghost Master: Resurrection - Frightful Night",
     "platforms": ["Switch" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Gnome Cottage Cleanup!",
+    "platforms": ["PC" ],
     "big": false
   },
   {
@@ -544,7 +400,25 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-18",
+    "title": "Bio-Breaker",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Blood Rails",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-18",
     "title": "Bloom & Dine",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Cozy Holiday 2",
     "platforms": ["PC" ],
     "big": false
   },
@@ -552,6 +426,12 @@ export const RELEASES = [
     "date": "2026-12-18",
     "title": "Death & Taxes Multiplayer RPG",
     "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Dimensionals",
+    "platforms": ["Xbox Series X|S", "PS5" ],
     "big": false
   },
   {
@@ -574,13 +454,73 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-18",
+    "title": "E.S.D.E.",
+    "platforms": ["Xbox Series X|S" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Echoes of Aincrad: Genesis Maidens",
+    "platforms": ["PS5", "PC", "Xbox Series X|S" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-18",
+    "title": "FD's Industry Tycoon",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-18",
     "title": "Galaxy Unwritten",
     "platforms": ["PC" ],
     "big": false
   },
   {
     "date": "2026-12-18",
+    "title": "Gunshot Arcade",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Le Guichet de nuit",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Lich Lords",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Mars Gardener",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-18",
     "title": "Rage Trip",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Sincognito",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Sort in Silence",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Space Cat Forever",
     "platforms": ["PC" ],
     "big": false
   },
@@ -616,13 +556,37 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-18",
+    "title": "The Divided",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-18",
     "title": "The Industrial Council",
     "platforms": ["PC" ],
     "big": false
   },
   {
     "date": "2026-12-18",
+    "title": "The New Year's School",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-18",
+    "title": "The Preservation District",
+    "platforms": ["PS5" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-18",
     "title": "Time Survivor",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Tribal Towers: Siege of the Shifting Fortress",
     "platforms": ["PC" ],
     "big": false
   },
@@ -634,8 +598,56 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-18",
+    "title": "Ultakia",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-18",
     "title": "Village Merchant",
     "platforms": ["Xbox Series X|S" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Crack Toss!",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Scratch It! Lucky Cards",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-20",
+    "title": "1,000,000 Zombies",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-20",
+    "title": "Beyblade X Evobattle: Digital Beybooster Vol.10",
+    "platforms": ["Switch" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-20",
+    "title": "Beyblade X Evobattle: Digital Beybooster Vol.9",
+    "platforms": ["Switch" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-20",
+    "title": "Hold the Line",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Donkey Jump: In the Loop",
+    "platforms": ["PC" ],
     "big": false
   },
   {
