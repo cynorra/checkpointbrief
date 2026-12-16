@@ -41,12 +41,12 @@ Grand Theft Auto V pioneered character switching among Michael, Franklin, and Tr
 <tr><td>Grand Theft Auto IV (2008)</td><td>Single Protagonist (Niko Bellic)</td><td>None (Episodic DLC featured separate leads)</td><td>Solitary immigrant revenge &amp; disillusionment</td></tr>
 <tr><td>Grand Theft Auto V (2013)</td><td>Three Protagonists (Michael, Franklin, Trevor)</td><td>Radial character wheel with global camera zoom</td><td>Disconnected criminal paths converging on major scores</td></tr>
 <tr><td>Red Dead Redemption 2 (2018)</td><td>Single Protagonist (Arthur Morgan / John Marston)</td><td>Linear narrative transition between chapters</td><td>Tragic personal redemption and gang disintegration</td></tr>
-<tr><td>Grand Theft Auto VI (2026)</td><td>Two Protagonists (Jason Duval &amp; Lucia Caminos)</td><td>Seamless tactical swap during co-op robberies</td><td>Intimate criminal partnership and shared survival</td></tr>
+<tr><td>Grand Theft Auto VI (2026)</td><td>Two Protagonists (Jason Duval &amp; Lucia Caminos)</td><td>Smooth tactical swap during co-op robberies</td><td>Intimate criminal partnership and shared survival</td></tr>
 </tbody>
 </table>
 </div>
 
-During coordinated operations (such as convenience store robberies, bank heists, or getaway chases), footage indicates seamless tactical switching, allowing players to swap between the bag-handler and the armed lookout in real time. In free-roam, players can explore Leonida independently as either character or rendezvous for joint activities.
+During coordinated operations (such as convenience store robberies, bank heists, or getaway chases), footage indicates smooth tactical switching, allowing players to swap between the bag-handler and the armed lookout in real time. In free-roam, players can explore Leonida independently as either character or rendezvous for joint activities.
 
 ## Confirmed Supporting Characters and Factions
 

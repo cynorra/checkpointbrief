@@ -65,6 +65,10 @@ Rockstar has typically announced PC versions with a date months ahead, so the fi
 - **Ignore "PC download" and "PC requirements" pages.** None exist. See our note on [fake system requirements](/guides/gta-6-pc-release/).
 - **A console purchase doesn't carry over.** Rockstar hasn't mentioned cross-buy or cross-save, so don't assume either.
 
+### Why Rockstar's PC ports take extra months
+
+Historically, Rockstar has not treated PC releases as simple console mirrors. Both GTA V and Red Dead Redemption 2 arrived on PC with unlocked frame-rate ceilings, ultrawide monitor support, deeper draw-distance sliders, custom graphics menus, and Rockstar Games Launcher integration—alongside anti-cheat work for online play. Building and validating those features across hundreds of GPU, driver, and CPU combinations takes a separate QA cycle after the fixed-hardware PS5 and Xbox launch stabilizes.
+
 When Rockstar announces anything about PC, we'll update this guide and the [GTA 6 hub](/gta-6/).
 
 ## Official Sources and Verification

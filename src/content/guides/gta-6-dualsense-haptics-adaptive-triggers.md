@@ -9,7 +9,7 @@ draft: true
 
 ## Adaptive Triggers: Weapon Recoil and Vehicle Dynamics Simulation
 
-Rockstar Games has confirmed that GTA 6 will leverage the DualSense controller's adaptive triggers to provide nuanced feedback for both combat and vehicle operation. This technology allows for variable resistance and vibration in the L2 and R2 triggers, simulating physical actions within the game world.
+Rockstar Games has confirmed that GTA 6 will use the DualSense controller's adaptive triggers to provide nuanced feedback for both combat and vehicle operation. This technology allows for variable resistance and vibration in the L2 and R2 triggers, simulating physical actions within the game world.
 
 For firearms, players will experience distinct trigger pull weights and recoil sensations. For instance, a pistol's trigger might offer light, consistent resistance, while a shotgun could feature a heavier, more pronounced pull followed by a strong kickback upon firing. Automatic weapons are expected to provide sustained, rapid vibrations that mimic the weapon's firing rate and recoil pattern. This extends beyond simple vibration; the triggers physically resist the player's input, creating a tangible connection to the weapon's mechanics. Reloading actions or weapon jams could also manifest as unique trigger feedback, signaling critical gameplay states without requiring visual cues.
 

@@ -5,13 +5,13 @@ published: 2026-12-10
 updated: 2026-12-12
 tool: general
 ---
-**Sony’s Console Sharing and Offline Play feature allows two PlayStation 5 users to access a single digital copy of Grand Theft Auto 6 simultaneously, provided the owning account designates the secondary console as primary and the main owner plays while connected to the internet.** Navigating account activations, network dependencies, and the hefty 212 GB storage footprint requires precise configuration to avoid license locks during gameplay.
+**Sony’s Console Sharing and Offline Play feature allows two PlayStation 5 users to access a single digital copy of Grand Theft Auto 6 simultaneously, provided the owning account designates the secondary console as primary and the main owner plays while connected to the internet.** Moving through account activations, network dependencies, and the hefty 212 GB storage footprint requires precise configuration to avoid license locks during gameplay.
 
 ## Configuring Primary Console Activation on PlayStation 5
 
 To share a digital purchase of Grand Theft Auto 6 across two distinct PlayStation 5 hardware units, the account that purchased the game must configure console sharing on the secondary user's system. This process transfers offline license privileges to the secondary console while allowing the purchasing account to retain access on their own hardware via online verification.
 
-Navigate the system UI using the following exact menu path on the console belonging to the friend or family member who will share the game:
+Move through the system UI using the following exact menu path on the console belonging to the friend or family member who will share the game:
 
 1. Select **Settings** (the gear icon) from the top-right corner of the PS5 home screen.
 2. Scroll down and select **Users and Accounts**.

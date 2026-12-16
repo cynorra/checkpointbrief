@@ -58,6 +58,10 @@ Only watch on Rockstar's official YouTube channel or the [GTA VI site](https://w
 
 Possibly short spots and TV ads before launch, but the "launch trailer" label usually means it's the last big one. For who's in the trailers, see [GTA 6 characters](/guides/gta-6-jason-and-lucia/); for the places, see the [Leonida map guide](/guides/gta-6-map-leonida/).
 
+### How to read Rockstar trailers without getting burned by speculation
+
+Rockstar edits its trailers tightly around real in-engine capture, which makes it easy to over-interpret brief background shots. Treat anything shown for under a second—a billboard logo, a distant highway sign, or a passing vehicle—as environmental flavor rather than a promised gameplay system until Rockstar confirms it in a gameplay overview or support FAQ. Comparing trailer footage against the final console build also helps separate cutscenes from real-time gameplay frame rates.
+
 ## Official Sources and Verification
 
 - **Rockstar Games Official YouTube Channel:** [Verified 4K Trailer Broadcasts and Cinematic Reveals](https://www.youtube.com/@RockstarGames)

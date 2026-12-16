@@ -6,7 +6,7 @@ tool: general
 ---
 **Fixing slow PS5 download speeds requires switching your wireless band from 2.4GHz to 5GHz, manually inputting faster DNS servers like Cloudflare (1.1.1.1), and verifying your router's Quality of Service settings.** Addressing these bottlenecks prevents crawl speeds when managing massive files, such as downloading large titles outlined in the [PS5 Pre-Load Explained](/guides/what-does-pre-load-mean-on-ps5/) guide.
 
-## Navigating PS5 Network Settings for Band Selection
+## Moving through PS5 Network Settings for Band Selection
 
 By default, the PlayStation 5 often negotiates a connection on the overcrowded 2.4GHz Wi-Fi frequency band if both bands share a single SSID name on your home router. The 2.4GHz band suffers from severe interference from household appliances, Bluetooth devices, and neighboring routers, capping realistic throughput well below modern broadband speeds. 
 

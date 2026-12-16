@@ -28,7 +28,7 @@ While Vice City debuted in the top-down 1997 original as one of three selectable
 
 The 2002 classic was unapologetically defined by 1980s pop culture: *Miami Vice*, *Scarface*, pastel suits, roller-skaters on Ocean Drive, and one of the most celebrated licensed soundtracks in gaming history across radio stations like Flash FM and Wave 103. Tommy Vercetti's story was a classic mafia climb from street-level enforcer to drug kingpin.
 
-By contrast, Grand Theft Auto VI grounds Vice City in the present day. As showcased in [Rockstar's official reveal trailer](https://www.youtube.com/watch?v=QdBZY2fkU-0), the cultural lens shifts toward contemporary Florida satire: viral livestreaming culture, social media accounts, influencer lifestyle excess, mud-bogging subcultures, and hyper-commercialized luxury condo developments. The protagonists, [Jason and Lucia](/guides/gta-6-jason-and-lucia/), reflect a modern Bonnie-and-Clyde dynamic navigating high-stakes robberies rather than a retro cartel syndicate.
+By contrast, Grand Theft Auto VI grounds Vice City in the present day. As showcased in [Rockstar's official reveal trailer](https://www.youtube.com/watch?v=QdBZY2fkU-0), the cultural lens shifts toward contemporary Florida satire: viral livestreaming culture, social media accounts, influencer lifestyle excess, mud-bogging subcultures, and hyper-commercialized luxury condo developments. The protagonists, [Jason and Lucia](/guides/gta-6-jason-and-lucia/), reflect a modern Bonnie-and-Clyde dynamic moving through high-stakes robberies rather than a retro cartel syndicate.
 
 ## Map Scale, Biomes, and Architectural Density
 

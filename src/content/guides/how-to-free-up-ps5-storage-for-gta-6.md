@@ -78,7 +78,7 @@ Game save files are small but critical. Deleting them without a backup means los
 
 ## Preparing for GTA 6 Pre-Load and Installation
 
-With internal storage cleared, the final steps involve configuring your PS5 for a seamless Grand Theft Auto 6 pre-load and installation. Pre-loading for GTA 6 opened on November 10, 2026, and the game unlocks at midnight local time on November 19, 2026.
+With internal storage cleared, the final steps involve configuring your PS5 for a smooth Grand Theft Auto 6 pre-load and installation. Pre-loading for GTA 6 opened on November 10, 2026, and the game unlocks at midnight local time on November 19, 2026.
 
 **Key Preparations:**
 *   **Confirm Space:** Double-check your available Console Storage via **Settings > Storage**. Leave a comfortable margin above Rockstar's 212 GB figure.

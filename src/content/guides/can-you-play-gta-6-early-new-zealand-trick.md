@@ -46,6 +46,12 @@ The full list is in our [unlock time guide](/guides/gta-6-unlock-time/).
 
 There is nothing to time any more. Buy it on the PlayStation Store or Microsoft Store and it downloads like any other game. Leave room for it: Rockstar's pre-load FAQ asked for up to 212 GB of free space, and our [file size guide](/guides/gta-6-file-size/) covers how to clear it. A boxed copy has no disc, only a download code, so it needs the same download ([details](/guides/gta-6-physical-edition-no-disc/)).
 
+## Why regional rollouts and region switches carry side effects
+
+Publishers still split major console launches into midnight local waves to spread authentication traffic across store servers instead of hitting every region in the same minute. On Xbox, temporarily changing the console's location setting does not alter your Microsoft account's billing country, so Microsoft has historically tolerated it for standard store launches, though store prices, currency displays, and Game Pass perks look strange until you switch back. Never buy currency gift cards or DLC from a mismatched storefront region, because add-on entitlements and refund policies are tied to the store region where the base license was purchased.
+
+For players on PlayStation 5, creating a second foreign PSN account solely to play a few hours early creates lasting headaches: trophies, cloud saves, and PlayStation Plus benefits stay split across accounts, and any future story expansion or in-game currency must be bought from the same regional store as the base game. Waiting for your local midnight release avoids every one of those account-management issues.
+
 ## Sources
 
 - [Rockstar Support: regional pre-load and release times](https://support.rockstargames.com/articles/29jV3Cv2cCgvwM1XgtMO5o/grand-theft-auto-vi-regional-pre-load-and-release-times-on-playstation-5-and-xbox-series-x-or-s)

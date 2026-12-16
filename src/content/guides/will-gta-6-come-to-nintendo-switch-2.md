@@ -29,11 +29,19 @@ The Switch 2 accepts microSD Express cards for extra space, so storage alone wou
 
 Nintendo publishes the screen, storage and output figures of the Switch 2 but not detailed processor or memory specifications, so comparisons you see with exact RAM or CPU numbers are based on reports and teardowns, not on Nintendo's spec sheet. Open-world games of this scale lean on both the processor (traffic, crowds, physics) and storage speed (streaming the map as you move). Whether Rockstar could fit GTA 6 into the Switch 2's power and battery budget is something only Rockstar can answer, and it has not.
 
+### Handheld thermal and cartridge limits
+
+Even beyond raw compute, a hybrid handheld introduces two practical constraints that home consoles do not face. First, a game running off battery in handheld mode has to stay inside a tight wattage envelope so the system stays cool and quiet, which leaves far less sustained CPU and memory-bandwidth headroom than a wall-powered PS5 or Xbox Series X. Second, physical Switch 2 game cards have much smaller capacities than a 212 GB digital install, meaning any hypothetical port would either require heavy asset compression and lower-resolution textures or ship as a download-required release—both of which take substantial dedicated engineering time after the main console launch.
+
 ## How to know if it changes
 
 - Watch the [Rockstar Games GTA VI page](https://www.rockstargames.com/VI) and the Rockstar Newswire: a new platform would be announced there first.
 - Check Nintendo's own announcements and eShop listings, not screenshots of store pages.
 - Our [release date calendar](/release-dates/) lists confirmed dates only, and the [GTA 6 hub](/gta-6/) is updated when Rockstar announces a change.
+
+## Cloud streaming vs. a native Switch 2 port
+
+Whenever a demanding open-world game skips Nintendo hardware, players often ask whether a cloud-streamed edition could fill the gap, as several third-party publishers tried on the original Switch. Rockstar has never released a cloud-only Nintendo eShop version of any Grand Theft Auto or Red Dead title, and streaming an open-world driving and shooting game over home Wi-Fi adds variable input lag and ongoing server costs per player. If Rockstar ever brings GTA 6 to Switch 2, a dedicated native port—or a trimmed-down later edition built after the PC release—remains far more consistent with its track record than a cloud version.
 
 ## Sources
 

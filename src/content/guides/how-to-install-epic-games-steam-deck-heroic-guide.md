@@ -6,7 +6,7 @@ tool: deals
 updated: 2026-11-18
 ---
 
-**To play Epic Games Store free titles on Steam Deck, install the Heroic Games Launcher via Desktop Mode's Discover Software Center, then configure it with your Epic account, download games, and add them as non-Steam shortcuts to integrate into Gaming Mode for optimal controller support and performance.** This process requires navigating Linux environments and specific Proton compatibility layers, which are detailed in the step-by-step instructions below.
+**To play Epic Games Store free titles on Steam Deck, install the Heroic Games Launcher via Desktop Mode's Discover Software Center, then configure it with your Epic account, download games, and add them as non-Steam shortcuts to integrate into Gaming Mode for optimal controller support and performance.** This process requires moving through Linux environments and specific Proton compatibility layers, which are detailed in the step-by-step instructions below.
 
 ## Initial Setup: Accessing Desktop Mode and Installing Heroic
 
@@ -44,7 +44,7 @@ After installation, Heroic requires configuration to access your Epic Games libr
 
 ## Integrating Epic Games into Steam Gaming Mode
 
-For the best Steam Deck experience, including controller support, Steam Input customization, and seamless library integration, add your installed Epic Games titles as non-Steam games to your Steam library.
+For the best Steam Deck experience, including controller support, Steam Input customization, and smooth library integration, add your installed Epic Games titles as non-Steam games to your Steam library.
 
 1.  **Add Game to Steam:**
     *   In Heroic, navigate to the game you just installed.
@@ -59,7 +59,7 @@ For the best Steam Deck experience, including controller support, Steam Input cu
     *   Check `Force the use of a specific Steam Play compatibility tool`.
     *   From the dropdown menu, select the `Proton GE` version you installed via Heroic (e.g., `GE-Proton8-25`).
 3.  **Launch and Test:**
-    *   Launch the game from your Steam library. It should now run with Proton GE, leveraging Steam Input for controller support.
+    *   Launch the game from your Steam library. It should now run with Proton GE, using Steam Input for controller support.
 
 ## Heroic Games Launcher vs. Direct Epic Games Launcher Installation
 
@@ -91,7 +91,7 @@ While it is technically possible to install the official Epic Games Launcher dir
 </tr>
 <tr>
 <td>**Offline Mode**</td>
-<td>Robust offline play support for installed games.</td>
+<td>Reliable offline play support for installed games.</td>
 <td>Epic Games Launcher can be finicky with offline mode, sometimes requiring online checks.</td>
 </tr>
 <tr>
@@ -111,7 +111,7 @@ While it is technically possible to install the official Epic Games Launcher dir
 </tr>
 <tr>
 <td>**Controller Support**</td>
-<td>Seamless Steam Input for individual game shortcuts.</td>
+<td>Smooth Steam Input for individual game shortcuts.</td>
 <td>Can be complex to configure Steam Input for the launcher and then the game.</td>
 </tr>
 </tbody>

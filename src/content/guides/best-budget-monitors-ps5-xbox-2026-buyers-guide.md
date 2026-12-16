@@ -6,7 +6,7 @@ updated: 2026-12-12
 tool: general
 ---
 
-**Finding a sub-$300 display that delivers uncompressed 48Gbps HDMI 2.1 bandwidth, native 120Hz support, and variable refresh rate (VRR) for the PlayStation 5 and Xbox Series X requires navigating strict panel limitations and bandwidth throttling.** Understanding these technical differences prevents unexpected compromises in resolution scaling, chroma subsampling, and HDR peak brightness during intensive gaming sessions.
+**Finding a sub-$300 display that delivers uncompressed 48Gbps HDMI 2.1 bandwidth, native 120Hz support, and variable refresh rate (VRR) for the PlayStation 5 and Xbox Series X requires moving through strict panel limitations and bandwidth throttling.** Understanding these technical differences prevents unexpected compromises in resolution scaling, chroma subsampling, and HDR peak brightness during intensive gaming sessions.
 
 ## Technical Requirements for Console HDMI 2.1 Displays
 

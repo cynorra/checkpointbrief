@@ -23,7 +23,7 @@ Players managing limited internal console capacity can offload titles without lo
 5. Check the boxes next to the native PS5 games intended for archival.
 6. Select **Move** and confirm the prompt. 
 
-The console transfers the files to the external drive at speeds dictated by the connected drive type and the USB port specification. Reversing this process to bring a game back to the internal drive requires navigating to the **USB Extended Storage** tab within the same storage menu, selecting the archived title, and executing the move command.
+The console transfers the files to the external drive at speeds dictated by the connected drive type and the USB port specification. Reversing this process to bring a game back to the internal drive requires moving through to the **USB Extended Storage** tab within the same storage menu, selecting the archived title, and executing the move command.
 
 ## Native PS5 Versus PS4 Storage Capabilities
 
