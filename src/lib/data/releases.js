@@ -484,6 +484,12 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-18",
+    "title": "Iron Saga VS",
+    "platforms": ["PS5" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-18",
     "title": "Le Guichet de nuit",
     "platforms": ["PC" ],
     "big": false
@@ -498,6 +504,12 @@ export const RELEASES = [
     "date": "2026-12-18",
     "title": "Mars Gardener",
     "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Race Condition",
+    "platforms": ["PS5" ],
     "big": false
   },
   {
@@ -609,6 +621,12 @@ export const RELEASES = [
     "big": false
   },
   {
+    "date": "2026-12-18",
+    "title": "Yumezame no Kasetsu",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
     "date": "2026-12-19",
     "title": "Crack Toss!",
     "platforms": ["PC" ],
@@ -622,12 +640,6 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-20",
-    "title": "1,000,000 Zombies",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-20",
     "title": "Beyblade X Evobattle: Digital Beybooster Vol.10",
     "platforms": ["Switch" ],
     "big": false
@@ -636,18 +648,6 @@ export const RELEASES = [
     "date": "2026-12-20",
     "title": "Beyblade X Evobattle: Digital Beybooster Vol.9",
     "platforms": ["Switch" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-20",
-    "title": "Hold the Line",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-21",
-    "title": "Donkey Jump: In the Loop",
-    "platforms": ["PC" ],
     "big": false
   },
   {
