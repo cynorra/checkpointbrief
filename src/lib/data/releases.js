@@ -148,6 +148,12 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-17",
+    "title": "Arcade Archives 2: Radical Radial",
+    "platforms": ["PS5" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-17",
     "title": "Archa",
     "platforms": ["PC" ],
     "big": false
@@ -389,6 +395,12 @@ export const RELEASES = [
   {
     "date": "2026-12-17",
     "title": "Wagon Keep",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Whenster",
     "platforms": ["PC" ],
     "big": false
   },
@@ -636,18 +648,6 @@ export const RELEASES = [
     "date": "2026-12-19",
     "title": "Scratch It! Lucky Cards",
     "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-20",
-    "title": "Beyblade X Evobattle: Digital Beybooster Vol.10",
-    "platforms": ["Switch" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-20",
-    "title": "Beyblade X Evobattle: Digital Beybooster Vol.9",
-    "platforms": ["Switch" ],
     "big": false
   },
   {
