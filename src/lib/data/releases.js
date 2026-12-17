@@ -460,6 +460,12 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-21",
+    "title": "Music Studio Tycoon",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-21",
     "title": "Oceanarium Fishing",
     "platforms": ["PC" ],
     "big": false
@@ -503,6 +509,12 @@ export const RELEASES = [
   {
     "date": "2026-12-21",
     "title": "The Gloaming Hand",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Wade: Fly Fishing",
     "platforms": ["PC" ],
     "big": false
   },
@@ -616,19 +628,7 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-24",
-    "title": "Bros of Bench",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-24",
     "title": "Dendron 64",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-24",
-    "title": "Exorcist",
     "platforms": ["PC" ],
     "big": false
   },
