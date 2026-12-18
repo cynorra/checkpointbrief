@@ -4,7 +4,7 @@
 // entries here; past dates drop off the calendar automatically.
 // Auto-maintained by scripts/update-releases.mjs via Twitch IGDB API.
 
-export const CHECKED = "2026-12-17";
+export const CHECKED = "2026-12-18";
 
 const P = { PC: "PC", PS5: "PS5", XS: "Xbox Series X|S", NS: "Switch", NS2: "Switch 2" };
 
@@ -115,234 +115,6 @@ export const RELEASES = [
     "title": "Path of Exile 2",
     "platforms": ["PC", "PS5", "Xbox Series X|S" ],
     "note": "Full release"
-  },
-  {
-    "date": "2026-12-18",
-    "title": "Bio-Breaker",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-18",
-    "title": "Blood Rails",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-18",
-    "title": "Bloom & Dine",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-18",
-    "title": "Cozy Holiday 2",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-18",
-    "title": "Death & Taxes Multiplayer RPG",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-18",
-    "title": "Dimensionals",
-    "platforms": ["Xbox Series X|S", "PS5" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-18",
-    "title": "Dominoir",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-18",
-    "title": "Dragon Up! Together",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-18",
-    "title": "Drunken Hog",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-18",
-    "title": "E.S.D.E.",
-    "platforms": ["Xbox Series X|S" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-18",
-    "title": "Echoes of Aincrad: Genesis Maidens",
-    "platforms": ["PS5", "PC", "Xbox Series X|S" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-18",
-    "title": "FD's Industry Tycoon",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-18",
-    "title": "Galaxy Unwritten",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-18",
-    "title": "Gunshot Arcade",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-18",
-    "title": "Iron Saga VS",
-    "platforms": ["PS5" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-18",
-    "title": "Le Guichet de nuit",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-18",
-    "title": "Lich Lords",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-18",
-    "title": "Mars Gardener",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-18",
-    "title": "Race Condition",
-    "platforms": ["PS5" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-18",
-    "title": "Rage Trip",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-18",
-    "title": "Sincognito",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-18",
-    "title": "Sort in Silence",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-18",
-    "title": "Space Cat Forever",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-18",
-    "title": "Sugar Service",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-18",
-    "title": "Summer Pockets Sunnyside Stories",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-18",
-    "title": "Swish and Flick: Tidy Up Together",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-18",
-    "title": "Tekkai Jousai no Haika",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-18",
-    "title": "Tekkai Jousai no Haika: First Press Limited Edition",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-18",
-    "title": "The Divided",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-18",
-    "title": "The Industrial Council",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-18",
-    "title": "The New Year's School",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-18",
-    "title": "The Preservation District",
-    "platforms": ["PS5" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-18",
-    "title": "Time Survivor",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-18",
-    "title": "Tribal Towers: Siege of the Shifting Fortress",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-18",
-    "title": "Twilight Pretender",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-18",
-    "title": "Ultakia",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-18",
-    "title": "Village Merchant",
-    "platforms": ["Xbox Series X|S" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-18",
-    "title": "Yumezame no Kasetsu",
-    "platforms": ["PC" ],
-    "big": false
   },
   {
     "date": "2026-12-19",
@@ -479,6 +251,12 @@ export const RELEASES = [
   {
     "date": "2026-12-21",
     "title": "Rainbow Tower Defense",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Shovel That Snow: Nordic Cleaner",
     "platforms": ["PC" ],
     "big": false
   },
@@ -628,7 +406,37 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-24",
+    "title": "Bros of Bench",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-24",
+    "title": "Burning Boat",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-24",
+    "title": "Bus Fever Party: The Original",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-24",
+    "title": "Cathedral of Ash",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-24",
     "title": "Dendron 64",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-24",
+    "title": "Exorcist",
     "platforms": ["PC" ],
     "big": false
   },
@@ -646,6 +454,12 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-24",
+    "title": "Little Re-collector",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-24",
     "title": "Loopr",
     "platforms": ["PC" ],
     "big": false
@@ -653,6 +467,54 @@ export const RELEASES = [
   {
     "date": "2026-12-24",
     "title": "Love D3ath Love",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-24",
+    "title": "Mountain Mover",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-24",
+    "title": "No Return Address",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-24",
+    "title": "Ooe",
+    "platforms": ["Switch" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-24",
+    "title": "Raiden Fighters 2 Remix",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-24",
+    "title": "Raiden Fighters Jet Remix",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-24",
+    "title": "Raiden Fighters Remix",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-24",
+    "title": "Raiden Fighters Remix Collection",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-24",
+    "title": "Rollout Rally",
     "platforms": ["PC" ],
     "big": false
   },
@@ -676,6 +538,12 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-24",
+    "title": "That Drawing Thing",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-24",
     "title": "The Echo of MeMe: For You Adrift in the Sea of Reveries",
     "platforms": ["PC" ],
     "big": false
@@ -683,6 +551,156 @@ export const RELEASES = [
   {
     "date": "2026-12-24",
     "title": "The Mortal",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Asteroid Patrol",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Awon Online",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Cartomancy",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Dramatical Murder Re:code - Nitro Archive",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Homerarete Nobiru SR Shoujo-tachi 2",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Kanade Escape",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Lawless Streets",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Makina",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Null",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Power Racing Bundle 4",
+    "platforms": ["Switch" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-25",
+    "title": "The Hero's Legacy",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Wishknot",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-26",
+    "title": "Heavy Duty",
+    "platforms": ["PS5" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-28",
+    "title": "Borrowed Glow",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-28",
+    "title": "Bound by Fate: Cursed Soulmates",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-28",
+    "title": "Captain Nemo",
+    "platforms": ["Xbox Series X|S" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-28",
+    "title": "Eudia of the Sky City",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-28",
+    "title": "FishInc",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-28",
+    "title": "Plobania 47/B",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-28",
+    "title": "Senti Metrica",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-29",
+    "title": "Delivery Survivors",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-29",
+    "title": "Dustbloom",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-29",
+    "title": "Overbooked",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-29",
+    "title": "Talescape",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-29",
+    "title": "Tatakabu-Do: Hammer and Helmet",
     "platforms": ["PC" ],
     "big": false
   },
