@@ -4,7 +4,7 @@
 // entries here; past dates drop off the calendar automatically.
 // Auto-maintained by scripts/update-releases.mjs via Twitch IGDB API.
 
-export const CHECKED = "2026-12-18";
+export const CHECKED = "2026-12-19";
 
 const P = { PC: "PC", PS5: "PS5", XS: "Xbox Series X|S", NS: "Switch", NS2: "Switch 2" };
 
@@ -117,18 +117,6 @@ export const RELEASES = [
     "note": "Full release"
   },
   {
-    "date": "2026-12-19",
-    "title": "Crack Toss!",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-19",
-    "title": "Scratch It! Lucky Cards",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
     "date": "2026-12-20",
     "title": "1,000,000 Zombies",
     "platforms": ["PC" ],
@@ -180,6 +168,12 @@ export const RELEASES = [
     "date": "2026-12-21",
     "title": "Donkey Jump: In the Loop",
     "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-21",
+    "title": "DungeonBox",
+    "platforms": ["Xbox Series X|S" ],
     "big": false
   },
   {
@@ -328,6 +322,12 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-22",
+    "title": "Love Delivery: Juhee's After Story (Secret Plus)",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-22",
     "title": "Please, Tell Me Why?",
     "platforms": ["PC" ],
     "big": false
@@ -359,6 +359,12 @@ export const RELEASES = [
   {
     "date": "2026-12-23",
     "title": "Fantasy Wars: Endless Heroes",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-23",
+    "title": "Ho Ho Oh No!",
     "platforms": ["PC" ],
     "big": false
   },
@@ -677,12 +683,6 @@ export const RELEASES = [
   {
     "date": "2026-12-29",
     "title": "Delivery Survivors",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-29",
-    "title": "Dustbloom",
     "platforms": ["PC" ],
     "big": false
   },
