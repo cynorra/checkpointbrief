@@ -4,7 +4,7 @@
 // entries here; past dates drop off the calendar automatically.
 // Auto-maintained by scripts/update-releases.mjs via Twitch IGDB API.
 
-export const CHECKED = "2026-12-19";
+export const CHECKED = "2026-12-20";
 
 const P = { PC: "PC", PS5: "PS5", XS: "Xbox Series X|S", NS: "Switch", NS2: "Switch 2" };
 
@@ -115,30 +115,6 @@ export const RELEASES = [
     "title": "Path of Exile 2",
     "platforms": ["PC", "PS5", "Xbox Series X|S" ],
     "note": "Full release"
-  },
-  {
-    "date": "2026-12-20",
-    "title": "1,000,000 Zombies",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-20",
-    "title": "Beyblade X Evobattle: Digital Beybooster Vol.10",
-    "platforms": ["Switch" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-20",
-    "title": "Beyblade X Evobattle: Digital Beybooster Vol.9",
-    "platforms": ["Switch" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-20",
-    "title": "Hold the Line",
-    "platforms": ["PC" ],
-    "big": false
   },
   {
     "date": "2026-12-21",
@@ -688,7 +664,25 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-29",
+    "title": "Dustbloom",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-29",
+    "title": "Ghost Keeper",
+    "platforms": ["Xbox Series X|S" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-29",
     "title": "Overbooked",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-29",
+    "title": "Recycle Shop Eco",
     "platforms": ["PC" ],
     "big": false
   },
@@ -701,6 +695,12 @@ export const RELEASES = [
   {
     "date": "2026-12-29",
     "title": "Tatakabu-Do: Hammer and Helmet",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-29",
+    "title": "Till the Field",
     "platforms": ["PC" ],
     "big": false
   },
