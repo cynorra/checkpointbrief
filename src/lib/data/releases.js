@@ -328,6 +328,12 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-23",
+    "title": "Delo №17",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-23",
     "title": "F-2 Missions: Case One",
     "platforms": ["PC" ],
     "big": false
@@ -695,12 +701,6 @@ export const RELEASES = [
   {
     "date": "2026-12-29",
     "title": "Tatakabu-Do: Hammer and Helmet",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-29",
-    "title": "Till the Field",
     "platforms": ["PC" ],
     "big": false
   },
