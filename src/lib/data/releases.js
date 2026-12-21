@@ -4,7 +4,7 @@
 // entries here; past dates drop off the calendar automatically.
 // Auto-maintained by scripts/update-releases.mjs via Twitch IGDB API.
 
-export const CHECKED = "2026-12-20";
+export const CHECKED = "2026-12-21";
 
 const P = { PC: "PC", PS5: "PS5", XS: "Xbox Series X|S", NS: "Switch", NS2: "Switch 2" };
 
@@ -115,156 +115,6 @@ export const RELEASES = [
     "title": "Path of Exile 2",
     "platforms": ["PC", "PS5", "Xbox Series X|S" ],
     "note": "Full release"
-  },
-  {
-    "date": "2026-12-21",
-    "title": "Card Werewolf: Buzzrow Academy",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-21",
-    "title": "Cast n Chill",
-    "platforms": ["PS5", "Xbox Series X|S" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-21",
-    "title": "Crooked Crumbs",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-21",
-    "title": "Cry Wolf",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-21",
-    "title": "Donkey Jump: In the Loop",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-21",
-    "title": "DungeonBox",
-    "platforms": ["Xbox Series X|S" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-21",
-    "title": "Fishing Up",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-21",
-    "title": "Highway Station Simulator",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-21",
-    "title": "Homeguard",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-21",
-    "title": "Jelly Heads",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-21",
-    "title": "Just Shovel It!",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-21",
-    "title": "Kill or Be Killed",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-21",
-    "title": "Legacy of Mind",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-21",
-    "title": "Mike Goes on Hike",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-21",
-    "title": "Music Studio Tycoon",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-21",
-    "title": "Oceanarium Fishing",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-21",
-    "title": "Of the Devil: Episode 3",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-21",
-    "title": "Rainbow Tower Defense",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-21",
-    "title": "Shovel That Snow: Nordic Cleaner",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-21",
-    "title": "Spin Cycle",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-21",
-    "title": "Textures Not Found",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-21",
-    "title": "The Blackiron Tithe",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-21",
-    "title": "The Dowsing",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-21",
-    "title": "The Gloaming Hand",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-21",
-    "title": "Wade: Fly Fishing",
-    "platforms": ["PC" ],
-    "big": false
   },
   {
     "date": "2026-12-22",
@@ -664,7 +514,19 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-29",
+    "title": "Big Brawl",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-29",
     "title": "Delivery Survivors",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-29",
+    "title": "Don't Break It",
     "platforms": ["PC" ],
     "big": false
   },
@@ -678,6 +540,12 @@ export const RELEASES = [
     "date": "2026-12-29",
     "title": "Ghost Keeper",
     "platforms": ["Xbox Series X|S" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-29",
+    "title": "No More BzZz",
+    "platforms": ["PC" ],
     "big": false
   },
   {
@@ -701,6 +569,132 @@ export const RELEASES = [
   {
     "date": "2026-12-29",
     "title": "Tatakabu-Do: Hammer and Helmet",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-29",
+    "title": "Till the Field",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Birds Hunting",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Border of Rain",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Chess of the Hidden Gates",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Crown Control",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Crystal Surge",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-30",
+    "title": "DineInn",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Draw Race",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-30",
+    "title": "NonPlatonic Forms",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-30",
+    "title": "The Dead Front",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-30",
+    "title": "The Sons of Bostan",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Tiara",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Touhou Niku Danmaku",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Train Cargo: Nightshift",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-30",
+    "title": "True Bad Happy End",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
+    "title": "5 Star Fishy",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Fruit of Choice",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Heart Dungeon",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Inazuma Eleven Re",
+    "platforms": ["PC", "PS5", "Switch" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Polda 8",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Sligga Trigger",
     "platforms": ["PC" ],
     "big": false
   },
