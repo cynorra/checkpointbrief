@@ -370,6 +370,12 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-24",
+    "title": "Spacel",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-24",
     "title": "Sponge Bridges",
     "platforms": ["PC" ],
     "big": false
@@ -389,6 +395,12 @@ export const RELEASES = [
   {
     "date": "2026-12-24",
     "title": "The Mortal",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-25",
+    "title": "A Lot of Snow",
     "platforms": ["PC" ],
     "big": false
   },
@@ -683,7 +695,7 @@ export const RELEASES = [
   {
     "date": "2026-12-31",
     "title": "Inazuma Eleven Re",
-    "platforms": ["PC", "PS5", "Switch" ],
+    "platforms": ["PC" ],
     "big": false
   },
   {
