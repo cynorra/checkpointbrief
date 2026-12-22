@@ -118,6 +118,12 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-23",
+    "title": "Bergbau",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-23",
     "title": "Delo №17",
     "platforms": ["PC" ],
     "big": false
@@ -371,6 +377,12 @@ export const RELEASES = [
   {
     "date": "2026-12-25",
     "title": "Dramatical Murder Re:code - Nitro Archive",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Happy Saint Sheol: Mouja Shoujo Maya",
     "platforms": ["PC" ],
     "big": false
   },
@@ -685,12 +697,6 @@ export const RELEASES = [
     "title": "Steampunk Shinobi",
     "platforms": ["PC" ],
     "big": false
-  },
-  {
-    "date": "2026-12-31",
-    "title": "Thick as Thieves",
-    "platforms": ["PS5", "Xbox Series X|S" ],
-    "big": true
   },
   {
     "date": "2027-01-15",
