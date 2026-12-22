@@ -4,7 +4,7 @@
 // entries here; past dates drop off the calendar automatically.
 // Auto-maintained by scripts/update-releases.mjs via Twitch IGDB API.
 
-export const CHECKED = "2026-12-21";
+export const CHECKED = "2026-12-22";
 
 const P = { PC: "PC", PS5: "PS5", XS: "Xbox Series X|S", NS: "Switch", NS2: "Switch 2" };
 
@@ -115,66 +115,6 @@ export const RELEASES = [
     "title": "Path of Exile 2",
     "platforms": ["PC", "PS5", "Xbox Series X|S" ],
     "note": "Full release"
-  },
-  {
-    "date": "2026-12-22",
-    "title": "Bubbits",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-22",
-    "title": "DeckTerra",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-22",
-    "title": "Farm of the Unseen",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-22",
-    "title": "Gold Mining Simulator: Definitive Edition",
-    "platforms": ["Xbox Series X|S" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-22",
-    "title": "Lanternfall",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-22",
-    "title": "Love Delivery: Juhee's After Story (Secret Plus)",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-22",
-    "title": "Please, Tell Me Why?",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-22",
-    "title": "The Gastarbeiters",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-22",
-    "title": "Track Record: Music Career Tycoon",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-22",
-    "title": "Wildseed",
-    "platforms": ["PC" ],
-    "big": false
   },
   {
     "date": "2026-12-23",
@@ -377,6 +317,12 @@ export const RELEASES = [
   {
     "date": "2026-12-24",
     "title": "Sponge Bridges",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-24",
+    "title": "Summit's Wrong",
     "platforms": ["PC" ],
     "big": false
   },
@@ -682,6 +628,18 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-31",
+    "title": "Blood Peace",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Chi Project",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
     "title": "Fruit of Choice",
     "platforms": ["PC" ],
     "big": false
@@ -695,6 +653,12 @@ export const RELEASES = [
   {
     "date": "2026-12-31",
     "title": "Inazuma Eleven Re",
+    "platforms": ["PC", "PS5", "Switch" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Nerd: Tracing Dayline",
     "platforms": ["PC" ],
     "big": false
   },
@@ -706,9 +670,27 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-31",
+    "title": "Problem Solver Club",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
     "title": "Sligga Trigger",
     "platforms": ["PC" ],
     "big": false
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Steampunk Shinobi",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Thick as Thieves",
+    "platforms": ["PS5", "Xbox Series X|S" ],
+    "big": true
   },
   {
     "date": "2027-01-15",
