@@ -4,7 +4,7 @@
 // entries here; past dates drop off the calendar automatically.
 // Auto-maintained by scripts/update-releases.mjs via Twitch IGDB API.
 
-export const CHECKED = "2026-12-22";
+export const CHECKED = "2026-12-23";
 
 const P = { PC: "PC", PS5: "PS5", XS: "Xbox Series X|S", NS: "Switch", NS2: "Switch 2" };
 
@@ -117,78 +117,6 @@ export const RELEASES = [
     "note": "Full release"
   },
   {
-    "date": "2026-12-23",
-    "title": "Bergbau",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-23",
-    "title": "Delo №17",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-23",
-    "title": "F-2 Missions: Case One",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-23",
-    "title": "Fantasy Wars: Endless Heroes",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-23",
-    "title": "Ho Ho Oh No!",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-23",
-    "title": "Merge Match March",
-    "platforms": ["Xbox Series X|S" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-23",
-    "title": "Mugkeeper: Tidy Up the Grand Mug Hall!",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-23",
-    "title": "Shake",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-23",
-    "title": "Shrimperman",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-23",
-    "title": "Silent Authority: Blood & Bourbon",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-23",
-    "title": "The Bone Dancer's Bane",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-23",
-    "title": "Warhounds",
-    "platforms": ["Xbox Series X|S" ],
-    "big": false
-  },
-  {
     "date": "2026-12-24",
     "title": "Bros of Bench",
     "platforms": ["PC" ],
@@ -221,6 +149,12 @@ export const RELEASES = [
   {
     "date": "2026-12-24",
     "title": "Exorcist",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-24",
+    "title": "Fish or Die",
     "platforms": ["PC" ],
     "big": false
   },
@@ -472,6 +406,12 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-28",
+    "title": "Mutant Farm",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-28",
     "title": "Plobania 47/B",
     "platforms": ["PC" ],
     "big": false
@@ -640,6 +580,12 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-31",
+    "title": "Aegis Force: The Scorian War",
+    "platforms": ["Switch", "Xbox Series X|S" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
     "title": "Blood Peace",
     "platforms": ["PC" ],
     "big": false
@@ -647,6 +593,12 @@ export const RELEASES = [
   {
     "date": "2026-12-31",
     "title": "Chi Project",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Elodya",
     "platforms": ["PC" ],
     "big": false
   },
@@ -664,8 +616,20 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-31",
+    "title": "Hero Chest",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
     "title": "Inazuma Eleven Re",
     "platforms": ["PC", "PS5", "Switch" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Mearcair/System Pulse",
+    "platforms": ["PC" ],
     "big": false
   },
   {
@@ -682,8 +646,20 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-31",
+    "title": "Port Valley",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
     "title": "Problem Solver Club",
     "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Puzkin: Magnetic Odyssey",
+    "platforms": ["PC", "Switch" ],
     "big": false
   },
   {
@@ -697,6 +673,12 @@ export const RELEASES = [
     "title": "Steampunk Shinobi",
     "platforms": ["PC" ],
     "big": false
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Thick as Thieves",
+    "platforms": ["PS5", "Xbox Series X|S" ],
+    "big": true
   },
   {
     "date": "2027-01-15",
