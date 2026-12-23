@@ -118,6 +118,18 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-24",
+    "title": "Arcade Archives 2: Gaiapolis",
+    "platforms": ["PS5" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-24",
+    "title": "Arcade Archives 2: Guzzler",
+    "platforms": ["PS5" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-24",
     "title": "Bros of Bench",
     "platforms": ["PC" ],
     "big": false
@@ -406,6 +418,12 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-28",
+    "title": "Mourning Tide",
+    "platforms": ["Xbox Series X|S" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-28",
     "title": "Mutant Farm",
     "platforms": ["PC" ],
     "big": false
@@ -618,12 +636,6 @@ export const RELEASES = [
     "date": "2026-12-31",
     "title": "Hero Chest",
     "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-31",
-    "title": "Inazuma Eleven Re",
-    "platforms": ["PC", "PS5", "Switch" ],
     "big": false
   },
   {
