@@ -322,6 +322,12 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-29",
+    "title": "Queue Crew: A Co-op Theme Park Game",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-29",
     "title": "Recycle Shop Eco",
     "platforms": ["PC" ],
     "big": false
@@ -509,12 +515,6 @@ export const RELEASES = [
   {
     "date": "2026-12-31",
     "title": "Galago",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-31",
-    "title": "Gig Crawler",
     "platforms": ["PC" ],
     "big": false
   },
