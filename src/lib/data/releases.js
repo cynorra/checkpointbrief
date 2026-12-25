@@ -183,6 +183,18 @@ export const RELEASES = [
     "big": false
   },
   {
+    "date": "2026-12-28",
+    "title": "Suno Memo: Snowmelt Memory",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-29",
+    "title": "Before You Melt",
+    "platforms": ["Xbox Series X|S" ],
+    "big": false
+  },
+  {
     "date": "2026-12-29",
     "title": "Big Brawl",
     "platforms": ["PC" ],
@@ -305,6 +317,12 @@ export const RELEASES = [
   {
     "date": "2026-12-30",
     "title": "Draw Race",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Hoshi Toki no Tenmon-bu: Maboroshi no Ryuuseigun",
     "platforms": ["PC" ],
     "big": false
   },
@@ -484,12 +502,6 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-31",
-    "title": "Machine of the Wasteland",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-31",
     "title": "Mearcair/System Pulse",
     "platforms": ["PC" ],
     "big": false
@@ -527,12 +539,6 @@ export const RELEASES = [
   {
     "date": "2026-12-31",
     "title": "No Gods of Men",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-31",
-    "title": "On Donuts and Holes",
     "platforms": ["PC" ],
     "big": false
   },
@@ -659,12 +665,6 @@ export const RELEASES = [
   {
     "date": "2026-12-31",
     "title": "V.E.D.A: The Awakening of Souls",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-31",
-    "title": "Warbound",
     "platforms": ["PC" ],
     "big": false
   },
