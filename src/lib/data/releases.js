@@ -4,7 +4,7 @@
 // entries here; past dates drop off the calendar automatically.
 // Auto-maintained by scripts/update-releases.mjs via Twitch IGDB API.
 
-export const CHECKED = "2026-12-24";
+export const CHECKED = "2026-12-25";
 
 const P = { PC: "PC", PS5: "PS5", XS: "Xbox Series X|S", NS: "Switch", NS2: "Switch 2" };
 
@@ -115,96 +115,6 @@ export const RELEASES = [
     "title": "Path of Exile 2",
     "platforms": ["PC", "PS5", "Xbox Series X|S" ],
     "note": "Full release"
-  },
-  {
-    "date": "2026-12-25",
-    "title": "A Lot of Snow",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-25",
-    "title": "Asteroid Patrol",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-25",
-    "title": "Awon Online",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-25",
-    "title": "Blood Axe",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-25",
-    "title": "Cartomancy",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-25",
-    "title": "Dramatical Murder Re:code - Nitro Archive",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-25",
-    "title": "Happy Saint Sheol: Mouja Shoujo Maya",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-25",
-    "title": "Homerarete Nobiru SR Shoujo-tachi 2",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-25",
-    "title": "Kanade Escape",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-25",
-    "title": "Lawless Streets",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-25",
-    "title": "Makina",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-25",
-    "title": "Null",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-25",
-    "title": "Power Racing Bundle 4",
-    "platforms": ["Switch" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-25",
-    "title": "The Hero's Legacy",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-25",
-    "title": "Wishknot",
-    "platforms": ["PC" ],
-    "big": false
   },
   {
     "date": "2026-12-26",
@@ -478,7 +388,19 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-31",
+    "title": "ChaseTag",
+    "platforms": ["PC", "Switch" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
     "title": "Chi Project",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Coalescent: Tidal Rapture",
     "platforms": ["PC" ],
     "big": false
   },
@@ -520,6 +442,24 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-31",
+    "title": "Gig Crawler",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Grapple Car",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Grav My Balls",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
     "title": "Heart Dungeon",
     "platforms": ["PC" ],
     "big": false
@@ -539,6 +479,12 @@ export const RELEASES = [
   {
     "date": "2026-12-31",
     "title": "Immortal Boy",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Machine of the Wasteland",
     "platforms": ["PC" ],
     "big": false
   },
@@ -580,6 +526,18 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-31",
+    "title": "No Gods of Men",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
+    "title": "On Donuts and Holes",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
     "title": "Playable Alpha",
     "platforms": ["PC" ],
     "big": false
@@ -588,6 +546,12 @@ export const RELEASES = [
     "date": "2026-12-31",
     "title": "Pocket Wheels",
     "platforms": ["Switch", "PS5", "Xbox Series X|S", "PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Poem Ex Machina",
+    "platforms": ["PC" ],
     "big": false
   },
   {
@@ -640,6 +604,12 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-31",
+    "title": "Shrine Protectors",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
     "title": "Sligga Trigger",
     "platforms": ["PC" ],
     "big": false
@@ -648,6 +618,12 @@ export const RELEASES = [
     "date": "2026-12-31",
     "title": "Splash Girls",
     "platforms": ["PC", "Switch" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Star Squadron",
+    "platforms": ["PC" ],
     "big": false
   },
   {
@@ -670,9 +646,27 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-31",
+    "title": "The Shadow Beneath",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
     "title": "Thick as Thieves",
     "platforms": ["PS5", "Xbox Series X|S" ],
     "big": true
+  },
+  {
+    "date": "2026-12-31",
+    "title": "V.E.D.A: The Awakening of Souls",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Warbound",
+    "platforms": ["PC" ],
+    "big": false
   },
   {
     "date": "2027-01-15",
