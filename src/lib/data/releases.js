@@ -4,7 +4,7 @@
 // entries here; past dates drop off the calendar automatically.
 // Auto-maintained by scripts/update-releases.mjs via Twitch IGDB API.
 
-export const CHECKED = "2026-12-25";
+export const CHECKED = "2026-12-26";
 
 const P = { PC: "PC", PS5: "PS5", XS: "Xbox Series X|S", NS: "Switch", NS2: "Switch 2" };
 
@@ -117,12 +117,6 @@ export const RELEASES = [
     "note": "Full release"
   },
   {
-    "date": "2026-12-26",
-    "title": "Heavy Duty",
-    "platforms": ["PS5" ],
-    "big": false
-  },
-  {
     "date": "2026-12-28",
     "title": "Borrowed Glow",
     "platforms": ["PC" ],
@@ -203,12 +197,6 @@ export const RELEASES = [
   {
     "date": "2026-12-29",
     "title": "Delivery Survivors",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-29",
-    "title": "Don't Break It",
     "platforms": ["PC" ],
     "big": false
   },
@@ -304,12 +292,6 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-30",
-    "title": "Crystal Surge",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-30",
     "title": "DineInn",
     "platforms": ["PC" ],
     "big": false
@@ -383,6 +365,12 @@ export const RELEASES = [
   {
     "date": "2026-12-31",
     "title": "Blood Peace",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Bully Ball Brigade",
     "platforms": ["PC" ],
     "big": false
   },
@@ -502,6 +490,18 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-31",
+    "title": "Machine of the Wasteland",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Magic Scavenger",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
     "title": "Mearcair/System Pulse",
     "platforms": ["PC" ],
     "big": false
@@ -544,14 +544,20 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-31",
-    "title": "Playable Alpha",
+    "title": "On Donuts and Holes",
     "platforms": ["PC" ],
     "big": false
   },
   {
     "date": "2026-12-31",
-    "title": "Pocket Wheels",
-    "platforms": ["Switch", "PS5", "Xbox Series X|S", "PC" ],
+    "title": "People of Mine",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Playable Alpha",
+    "platforms": ["PC" ],
     "big": false
   },
   {
@@ -634,6 +640,12 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-31",
+    "title": "Stealer",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
     "title": "Steampunk Shinobi",
     "platforms": ["PC" ],
     "big": false
@@ -665,6 +677,12 @@ export const RELEASES = [
   {
     "date": "2026-12-31",
     "title": "V.E.D.A: The Awakening of Souls",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Warbound",
     "platforms": ["PC" ],
     "big": false
   },
