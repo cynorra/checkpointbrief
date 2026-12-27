@@ -4,7 +4,7 @@
 // entries here; past dates drop off the calendar automatically.
 // Auto-maintained by scripts/update-releases.mjs via Twitch IGDB API.
 
-export const CHECKED = "2026-12-26";
+export const CHECKED = "2026-12-27";
 
 const P = { PC: "PC", PS5: "PS5", XS: "Xbox Series X|S", NS: "Switch", NS2: "Switch 2" };
 
@@ -166,12 +166,6 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-28",
-    "title": "Plobania 47/B",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-28",
     "title": "Senti Metrica",
     "platforms": ["PC" ],
     "big": false
@@ -286,12 +280,6 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-30",
-    "title": "Crown Control",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-30",
     "title": "DineInn",
     "platforms": ["PC" ],
     "big": false
@@ -310,13 +298,19 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-30",
+    "title": "Kikaijikake no Machina",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-30",
     "title": "NonPlatonic Forms",
     "platforms": ["PC" ],
     "big": false
   },
   {
     "date": "2026-12-30",
-    "title": "The Dead Front",
+    "title": "Tabako no Hi ga Kieru made",
     "platforms": ["PC" ],
     "big": false
   },
@@ -406,12 +400,6 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-31",
-    "title": "Coalescent: Tidal Rapture",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-31",
     "title": "Conquest of Eldinar",
     "platforms": ["PC" ],
     "big": false
@@ -449,6 +437,12 @@ export const RELEASES = [
   {
     "date": "2026-12-31",
     "title": "Gig Crawler",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Gourmet Steak Odyssey",
     "platforms": ["PC" ],
     "big": false
   },
@@ -509,12 +503,6 @@ export const RELEASES = [
   {
     "date": "2026-12-31",
     "title": "Melted Time",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-31",
-    "title": "Moonbrella",
     "platforms": ["PC" ],
     "big": false
   },
@@ -623,6 +611,12 @@ export const RELEASES = [
   {
     "date": "2026-12-31",
     "title": "Sligga Trigger",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Software CEO",
     "platforms": ["PC" ],
     "big": false
   },
