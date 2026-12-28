@@ -4,7 +4,7 @@
 // entries here; past dates drop off the calendar automatically.
 // Auto-maintained by scripts/update-releases.mjs via Twitch IGDB API.
 
-export const CHECKED = "2026-12-27";
+export const CHECKED = "2026-12-28";
 
 const P = { PC: "PC", PS5: "PS5", XS: "Xbox Series X|S", NS: "Switch", NS2: "Switch 2" };
 
@@ -115,66 +115,6 @@ export const RELEASES = [
     "title": "Path of Exile 2",
     "platforms": ["PC", "PS5", "Xbox Series X|S" ],
     "note": "Full release"
-  },
-  {
-    "date": "2026-12-28",
-    "title": "Borrowed Glow",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-28",
-    "title": "Bound by Fate: Cursed Soulmates",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-28",
-    "title": "Captain Nemo",
-    "platforms": ["Xbox Series X|S" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-28",
-    "title": "Do the Dishes: Tidy Up the Restaurant",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-28",
-    "title": "Eudia of the Sky City",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-28",
-    "title": "FishInc",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-28",
-    "title": "Mourning Tide",
-    "platforms": ["Xbox Series X|S" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-28",
-    "title": "Mutant Farm",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-28",
-    "title": "Senti Metrica",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-28",
-    "title": "Suno Memo: Snowmelt Memory",
-    "platforms": ["PC" ],
-    "big": false
   },
   {
     "date": "2026-12-29",
@@ -370,6 +310,12 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-31",
+    "title": "Canvas Street",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
     "title": "Cappy & Tappy: Temples of Peril",
     "platforms": ["PC" ],
     "big": false
@@ -400,6 +346,12 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-31",
+    "title": "Colonisator",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
     "title": "Conquest of Eldinar",
     "platforms": ["PC" ],
     "big": false
@@ -418,7 +370,19 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-31",
+    "title": "Escape Velocity",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
     "title": "Eternal Fate: A Journey Begins",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Fishing Echoes",
     "platforms": ["PC" ],
     "big": false
   },
@@ -455,6 +419,12 @@ export const RELEASES = [
   {
     "date": "2026-12-31",
     "title": "Grav My Balls",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Growth",
     "platforms": ["PC" ],
     "big": false
   },
@@ -538,6 +508,12 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-31",
+    "title": "Out and About",
+    "platforms": ["Xbox Series X|S", "PS5" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
     "title": "People of Mine",
     "platforms": ["PC" ],
     "big": false
@@ -598,6 +574,12 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-31",
+    "title": "Red Rust Pioneers",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
     "title": "Sangra",
     "platforms": ["PC" ],
     "big": false
@@ -646,6 +628,12 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-31",
+    "title": "Striker!",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
     "title": "Telluria",
     "platforms": ["PC" ],
     "big": false
@@ -659,6 +647,12 @@ export const RELEASES = [
   {
     "date": "2026-12-31",
     "title": "The Shadow Beneath",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
+    "title": "The Symbiant II",
     "platforms": ["PC" ],
     "big": false
   },
