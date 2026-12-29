@@ -4,7 +4,7 @@
 // entries here; past dates drop off the calendar automatically.
 // Auto-maintained by scripts/update-releases.mjs via Twitch IGDB API.
 
-export const CHECKED = "2026-12-28";
+export const CHECKED = "2026-12-29";
 
 const P = { PC: "PC", PS5: "PS5", XS: "Xbox Series X|S", NS: "Switch", NS2: "Switch 2" };
 
@@ -117,90 +117,6 @@ export const RELEASES = [
     "note": "Full release"
   },
   {
-    "date": "2026-12-29",
-    "title": "Before You Melt",
-    "platforms": ["Xbox Series X|S" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-29",
-    "title": "Big Brawl",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-29",
-    "title": "Delivery Survivors",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-29",
-    "title": "Dustbloom",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-29",
-    "title": "Ghost Keeper",
-    "platforms": ["Xbox Series X|S" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-29",
-    "title": "No More BzZz",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-29",
-    "title": "Overbooked",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-29",
-    "title": "Overhours",
-    "platforms": ["Xbox Series X|S" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-29",
-    "title": "Queue Crew: A Co-op Theme Park Game",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-29",
-    "title": "Recycle Shop Eco",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-29",
-    "title": "Talescape",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-29",
-    "title": "Tatakabu-Do: Hammer and Helmet",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-29",
-    "title": "That’s Against Company Policy",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-29",
-    "title": "Till the Field",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
     "date": "2026-12-30",
     "title": "Birds Hunting",
     "platforms": ["PC" ],
@@ -298,6 +214,12 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-31",
+    "title": "Aghori",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
     "title": "Blood Peace",
     "platforms": ["PC" ],
     "big": false
@@ -317,6 +239,12 @@ export const RELEASES = [
   {
     "date": "2026-12-31",
     "title": "Cappy & Tappy: Temples of Peril",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Catacombs of the Yokai",
     "platforms": ["PC" ],
     "big": false
   },
@@ -364,6 +292,24 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-31",
+    "title": "Die to Play",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Discard All Hope",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Don't Get Caught",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
     "title": "Elodya",
     "platforms": ["PC" ],
     "big": false
@@ -382,7 +328,19 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-31",
+    "title": "Factories in Factories in Factories",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
     "title": "Fishing Echoes",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Forestless",
     "platforms": ["PC" ],
     "big": false
   },
@@ -448,6 +406,12 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-31",
+    "title": "I Am Night",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
     "title": "Immortal Boy",
     "platforms": ["PC" ],
     "big": false
@@ -461,6 +425,12 @@ export const RELEASES = [
   {
     "date": "2026-12-31",
     "title": "Magic Scavenger",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Mawang: Dark Lord Defense",
     "platforms": ["PC" ],
     "big": false
   },
@@ -514,6 +484,12 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-31",
+    "title": "Path for the Seeker",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
     "title": "People of Mine",
     "platforms": ["PC" ],
     "big": false
@@ -563,6 +539,12 @@ export const RELEASES = [
   {
     "date": "2026-12-31",
     "title": "Questing",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Raiders Rise",
     "platforms": ["PC" ],
     "big": false
   },
@@ -640,6 +622,12 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-31",
+    "title": "The Bunny Graveyard II",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
     "title": "The House in the Hollow",
     "platforms": ["PC" ],
     "big": false
@@ -664,7 +652,19 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-31",
+    "title": "Tuoni",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
     "title": "V.E.D.A: The Awakening of Souls",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Voyage Router",
     "platforms": ["PC" ],
     "big": false
   },
