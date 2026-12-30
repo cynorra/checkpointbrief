@@ -4,7 +4,7 @@
 // entries here; past dates drop off the calendar automatically.
 // Auto-maintained by scripts/update-releases.mjs via Twitch IGDB API.
 
-export const CHECKED = "2026-12-29";
+export const CHECKED = "2026-12-30";
 
 const P = { PC: "PC", PS5: "PS5", XS: "Xbox Series X|S", NS: "Switch", NS2: "Switch 2" };
 
@@ -117,90 +117,6 @@ export const RELEASES = [
     "note": "Full release"
   },
   {
-    "date": "2026-12-30",
-    "title": "Birds Hunting",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-30",
-    "title": "Border of Rain",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-30",
-    "title": "Chess of the Hidden Gates",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-30",
-    "title": "DineInn",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-30",
-    "title": "Draw Race",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-30",
-    "title": "Hoshi Toki no Tenmon-bu: Maboroshi no Ryuuseigun",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-30",
-    "title": "Kikaijikake no Machina",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-30",
-    "title": "NonPlatonic Forms",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-30",
-    "title": "Tabako no Hi ga Kieru made",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-30",
-    "title": "The Sons of Bostan",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-30",
-    "title": "Tiara",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-30",
-    "title": "Touhou Niku Danmaku",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-30",
-    "title": "Train Cargo: Nightshift",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-30",
-    "title": "True Bad Happy End",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
     "date": "2026-12-31",
     "title": "5 Star Fishy",
     "platforms": ["PC" ],
@@ -220,7 +136,31 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-31",
+    "title": "Among Space",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Ascension",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Block Beast",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
     "title": "Blood Peace",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
+    "title": "BoB: Battle of Bots",
     "platforms": ["PC" ],
     "big": false
   },
@@ -346,6 +286,12 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-31",
+    "title": "Four Hundred Catapults",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
     "title": "Fruit of Choice",
     "platforms": ["PC" ],
     "big": false
@@ -394,6 +340,12 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-31",
+    "title": "Hello World: a developer story",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
     "title": "Hero Chest",
     "platforms": ["PC" ],
     "big": false
@@ -401,6 +353,12 @@ export const RELEASES = [
   {
     "date": "2026-12-31",
     "title": "Hero's Hand",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Hyperflex Ultra",
     "platforms": ["PC" ],
     "big": false
   },
@@ -472,6 +430,12 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-31",
+    "title": "Ocean City Killer",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
     "title": "On Donuts and Holes",
     "platforms": ["PC" ],
     "big": false
@@ -490,6 +454,12 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-31",
+    "title": "Path of Mystery: A Brush with Death",
+    "platforms": ["Switch" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
     "title": "People of Mine",
     "platforms": ["PC" ],
     "big": false
@@ -497,12 +467,6 @@ export const RELEASES = [
   {
     "date": "2026-12-31",
     "title": "Playable Alpha",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2026-12-31",
-    "title": "Poem Ex Machina",
     "platforms": ["PC" ],
     "big": false
   },
@@ -562,6 +526,12 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-31",
+    "title": "Ripley Remembered",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
     "title": "Sangra",
     "platforms": ["PC" ],
     "big": false
@@ -586,8 +556,14 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-31",
-    "title": "Splash Girls",
-    "platforms": ["PC", "Switch" ],
+    "title": "Sonic Valkyria: Kanon",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Spider Dynasty",
+    "platforms": ["PC" ],
     "big": false
   },
   {
@@ -610,7 +586,25 @@ export const RELEASES = [
   },
   {
     "date": "2026-12-31",
+    "title": "Storm Settlers",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
     "title": "Striker!",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
+    "title": "SuperWeird",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Table for None",
     "platforms": ["PC" ],
     "big": false
   },
@@ -671,6 +665,12 @@ export const RELEASES = [
   {
     "date": "2026-12-31",
     "title": "Warbound",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Where the Chips Fall",
     "platforms": ["PC" ],
     "big": false
   },
