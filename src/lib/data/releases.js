@@ -442,6 +442,12 @@ export const RELEASES = [
   },
   {
     "date": "2027-01-01",
+    "title": "Pebble Piper",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2027-01-01",
     "title": "Pig Boss",
     "platforms": ["PC" ],
     "big": false
@@ -701,12 +707,6 @@ export const RELEASES = [
   {
     "date": "2027-01-04",
     "title": "Rice Bowl",
-    "platforms": ["PC" ],
-    "big": false
-  },
-  {
-    "date": "2027-01-04",
-    "title": "Tiny Hell",
     "platforms": ["PC" ],
     "big": false
   },
