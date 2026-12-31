@@ -4,7 +4,7 @@
 // entries here; past dates drop off the calendar automatically.
 // Auto-maintained by scripts/update-releases.mjs via Twitch IGDB API.
 
-export const CHECKED = "2026-12-30";
+export const CHECKED = "2026-12-31";
 
 const P = { PC: "PC", PS5: "PS5", XS: "Xbox Series X|S", NS: "Switch", NS2: "Switch 2" };
 
@@ -117,560 +117,596 @@ export const RELEASES = [
     "note": "Full release"
   },
   {
-    "date": "2026-12-31",
-    "title": "5 Star Fishy",
+    "date": "2027-01-01",
+    "title": "99 Nights In The Apocalypse",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Aegis Force: The Scorian War",
-    "platforms": ["Switch", "Xbox Series X|S" ],
+    "date": "2027-01-01",
+    "title": "After Party Tidy Up",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2027-01-01",
+    "title": "Alchemortis",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2027-01-01",
+    "title": "Angel in Inferno",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2027-01-01",
+    "title": "Atralith: Idle RPG",
+    "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2027-01-01",
+    "title": "Brave Billiards",
+    "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Aghori",
+    "date": "2027-01-01",
+    "title": "Breach",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Among Space",
+    "date": "2027-01-01",
+    "title": "Burger Smash",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Ascension",
+    "date": "2027-01-01",
+    "title": "Cash on Board: Armoured Logistics",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Block Beast",
+    "date": "2027-01-01",
+    "title": "Chess 2048",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Blood Peace",
+    "date": "2027-01-01",
+    "title": "Chronos Private Academy",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "BoB: Battle of Bots",
+    "date": "2027-01-01",
+    "title": "City Shop Master",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Bully Ball Brigade",
+    "date": "2027-01-01",
+    "title": "CityGenesis",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Canvas Street",
+    "date": "2027-01-01",
+    "title": "Clogfather",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Cappy & Tappy: Temples of Peril",
+    "date": "2027-01-01",
+    "title": "ConOps21: Subversion Protocol",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Catacombs of the Yokai",
+    "date": "2027-01-01",
+    "title": "Corinne",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Catena",
+    "date": "2027-01-01",
+    "title": "Count on Chaos",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Cereal Reaper",
+    "date": "2027-01-01",
+    "title": "CrazyVolleyball",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "ChaseTag",
-    "platforms": ["PC", "Switch" ],
+    "date": "2027-01-01",
+    "title": "CyberQuest",
+    "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Chi Project",
+    "date": "2027-01-01",
+    "title": "Cytokine Storm",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Colonisator",
+    "date": "2027-01-01",
+    "title": "Daedalia",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Conquest of Eldinar",
+    "date": "2027-01-01",
+    "title": "Deepwell Rising",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Crimson Frontier",
+    "date": "2027-01-01",
+    "title": "Dosmic",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Die to Play",
+    "date": "2027-01-01",
+    "title": "Duoshift",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Discard All Hope",
+    "date": "2027-01-01",
+    "title": "Elevator",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Don't Get Caught",
+    "date": "2027-01-01",
+    "title": "FOB Thunder",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Elodya",
+    "date": "2027-01-01",
+    "title": "Friendship Breakers",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Escape Velocity",
+    "date": "2027-01-01",
+    "title": "From the Touchline to the Boardroom",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Eternal Fate: A Journey Begins",
+    "date": "2027-01-01",
+    "title": "Goblin Card RPG: Tower Trials",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Factories in Factories in Factories",
+    "date": "2027-01-01",
+    "title": "Goodnight, B",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Fishing Echoes",
+    "date": "2027-01-01",
+    "title": "Hardcore Cyborg",
     "platforms": ["PC" ],
+    "big": false
+  },
+  {
+    "date": "2027-01-01",
+    "title": "Heidi's Legacy: Mountains Calling",
+    "platforms": ["PS5" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Forestless",
+    "date": "2027-01-01",
+    "title": "Hellcrown",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Four Hundred Catapults",
+    "date": "2027-01-01",
+    "title": "Idle Casino Empire",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Fruit of Choice",
+    "date": "2027-01-01",
+    "title": "Jetpack Mosaic",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Galago",
+    "date": "2027-01-01",
+    "title": "Just More Doors: Reframed & Redacted",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Gig Crawler",
+    "date": "2027-01-01",
+    "title": "Karous -The Blur of Re:venant- New Order",
+    "platforms": ["Switch", "PS5" ],
+    "big": false
+  },
+  {
+    "date": "2027-01-01",
+    "title": "Kill the Thing",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Gourmet Steak Odyssey",
+    "date": "2027-01-01",
+    "title": "Kloa: Child of the Forest",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Grapple Car",
+    "date": "2027-01-01",
+    "title": "Kristi Sky Islands",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Grav My Balls",
+    "date": "2027-01-01",
+    "title": "Lackgirl II: De Docta Ignorantia",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Growth",
+    "date": "2027-01-01",
+    "title": "LAN Rally",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Heart Dungeon",
+    "date": "2027-01-01",
+    "title": "Last Backup: A Digital Legacy Story",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Hello World: a developer story",
+    "date": "2027-01-01",
+    "title": "Last Floor: Paradox",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Hero Chest",
+    "date": "2027-01-01",
+    "title": "Leaky Business",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Hero's Hand",
+    "date": "2027-01-01",
+    "title": "Melisa",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Hyperflex Ultra",
+    "date": "2027-01-01",
+    "title": "Melt the Belt",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "I Am Night",
+    "date": "2027-01-01",
+    "title": "Midnight Flare",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Immortal Boy",
+    "date": "2027-01-01",
+    "title": "Name of the Will",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Machine of the Wasteland",
+    "date": "2027-01-01",
+    "title": "Narcissist Tail",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Magic Scavenger",
+    "date": "2027-01-01",
+    "title": "Nostalgiallo",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Mawang: Dark Lord Defense",
+    "date": "2027-01-01",
+    "title": "Pair Power Party Plot",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Mearcair/System Pulse",
+    "date": "2027-01-01",
+    "title": "Party Tycoon: Takeover",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Melted Time",
+    "date": "2027-01-01",
+    "title": "Pay Your Space Debt",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Mortal Quest",
+    "date": "2027-01-01",
+    "title": "Pig Boss",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Nerd: Tracing Dayline",
+    "date": "2027-01-01",
+    "title": "Please File Accurately",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Nightborn",
+    "date": "2027-01-01",
+    "title": "Polymorphite",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "No Gods of Men",
+    "date": "2027-01-01",
+    "title": "Pop-Up Purgatory",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Ocean City Killer",
+    "date": "2027-01-01",
+    "title": "Pro Football Dynasty",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "On Donuts and Holes",
+    "date": "2027-01-01",
+    "title": "Roll or Die",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Out and About",
-    "platforms": ["Xbox Series X|S", "PS5" ],
+    "date": "2027-01-01",
+    "title": "Ruptured Floor",
+    "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Path for the Seeker",
+    "date": "2027-01-01",
+    "title": "Sketch Switch",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Path of Mystery: A Brush with Death",
-    "platforms": ["Switch" ],
+    "date": "2027-01-01",
+    "title": "Slendyjan",
+    "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "People of Mine",
+    "date": "2027-01-01",
+    "title": "Snapped In The Act!",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Playable Alpha",
+    "date": "2027-01-01",
+    "title": "Sneaker Restoration Simulator",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Polda 8",
+    "date": "2027-01-01",
+    "title": "Solar Nations 2",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Port Valley",
+    "date": "2027-01-01",
+    "title": "Sort Them Sheep",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Potion in Motion",
+    "date": "2027-01-01",
+    "title": "SOS: Save Our Ship",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Problem Solver Club",
+    "date": "2027-01-01",
+    "title": "StarUniverse",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Puzkin: Magnetic Odyssey",
-    "platforms": ["PC", "Switch" ],
+    "date": "2027-01-01",
+    "title": "Sugoi Adventure! DragonSlayer",
+    "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Questing",
+    "date": "2027-01-01",
+    "title": "Sunwash",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Raiders Rise",
+    "date": "2027-01-01",
+    "title": "Surgecore",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Recital of the Heart",
+    "date": "2027-01-01",
+    "title": "Swarmtide",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Red Rust Pioneers",
+    "date": "2027-01-01",
+    "title": "Tale of Specters: Joseon 1592",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Ripley Remembered",
+    "date": "2027-01-01",
+    "title": "Technically Heroes",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Sangra",
+    "date": "2027-01-01",
+    "title": "The Battle of Olympus",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Shrine Protectors",
+    "date": "2027-01-01",
+    "title": "The Journey of the Relics",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Sligga Trigger",
+    "date": "2027-01-01",
+    "title": "Toast Rush",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Software CEO",
+    "date": "2027-01-01",
+    "title": "Touhou Chronicle of Youkai Prayers",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Sonic Valkyria: Kanon",
+    "date": "2027-01-01",
+    "title": "Unscheduled",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Spider Dynasty",
+    "date": "2027-01-01",
+    "title": "Voidhold",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Star Squadron",
+    "date": "2027-01-01",
+    "title": "Vora",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Stealer",
+    "date": "2027-01-01",
+    "title": "Wagonslaught",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Steampunk Shinobi",
+    "date": "2027-01-01",
+    "title": "Walking the Mirrored Night With the Moon",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Storm Settlers",
+    "date": "2027-01-01",
+    "title": "Watamari Part2: A Fake Marriage?",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Striker!",
+    "date": "2027-01-01",
+    "title": "What Happened to Emily",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "SuperWeird",
+    "date": "2027-01-01",
+    "title": "Will it Stand?",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Table for None",
+    "date": "2027-01-01",
+    "title": "Willowleaf Apothecary",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Telluria",
+    "date": "2027-01-01",
+    "title": "Wizard 64",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "The Bunny Graveyard II",
+    "date": "2027-01-01",
+    "title": "Yāoliàn Xīyóu",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "The House in the Hollow",
+    "date": "2027-01-01",
+    "title": "Zone X23",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "The Shadow Beneath",
+    "date": "2027-01-02",
+    "title": "Cascabel",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "The Symbiant II",
+    "date": "2027-01-02",
+    "title": "Cavaleiros Celestiais",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Thick as Thieves",
-    "platforms": ["PS5", "Xbox Series X|S" ],
-    "big": true
+    "date": "2027-01-04",
+    "title": "Haul",
+    "platforms": ["PC" ],
+    "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Tuoni",
+    "date": "2027-01-04",
+    "title": "Love Love Netanyahu",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "V.E.D.A: The Awakening of Souls",
+    "date": "2027-01-04",
+    "title": "Mall Manager",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Voyage Router",
+    "date": "2027-01-04",
+    "title": "Memory Leak",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Warbound",
+    "date": "2027-01-04",
+    "title": "Rice Bowl",
     "platforms": ["PC" ],
     "big": false
   },
   {
-    "date": "2026-12-31",
-    "title": "Where the Chips Fall",
+    "date": "2027-01-04",
+    "title": "Tiny Hell",
     "platforms": ["PC" ],
     "big": false
   },
